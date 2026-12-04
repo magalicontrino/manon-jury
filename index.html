@@ -91,7 +91,7 @@ div.key4.key4{grid-template-columns:repeat(2,minmax(0,1fr))!important}.rv{displa
 .bar{height:10px;border-radius:99px;background:#f0ede8;overflow:hidden;margin-top:8px}.bar span{display:block;height:100%;background:#e8308a;transition:width .4s}
 .toc a{display:block;break-inside:avoid}.prog{font-family:'DM Mono',monospace;font-size:13px;margin-top:18px}
 @media(max-width:640px){div[style*="display: grid"]{grid-template-columns:minmax(0,1fr)!important}div[style*="repeat(4, minmax(0, 1fr))"],div[style*="repeat(3, minmax(0, 1fr)); gap: 14px"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}.g2{grid-template-columns:minmax(0,1fr)}h1{font-size:32px!important}h2{font-size:22px}.ev{grid-template-columns:minmax(0,1fr);gap:6px}
-table,tbody,tr,td{display:block;width:100%!important}thead{display:none}tr{padding:10px 0;border-bottom:1px solid #e3dfd8}td{border:0;padding:3px 0 3px 7.2em;position:relative;min-height:1.4em}td::before{content:attr(data-l);position:absolute;left:0;width:6.8em;font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#6b6963;padding-top:3px}.ch{padding:6px 16px 18px}.step{padding:14px}}
+table,tbody,tr,td{display:block;width:100%!important}thead{display:none}tr{padding:10px 0;border-bottom:1px solid #e3dfd8}td{border:0;padding:6px 0}td::before{content:attr(data-l);display:block;margin-bottom:2px;font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#6b6963}.ch{padding:6px 16px 18px}.step{padding:14px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar span{transition:none}}
 @media print{.tabbar,.sheet{display:none!important}.hd{break-before:page;margin-top:0!important}.hd::before{display:none}body{padding:0}@page{size:A4;margin:16mm 0}.cd,.l,.d,tr,.hd,.step,.ev,.td,div[style*="border-radius"]{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}</style></head><body>
 <nav class="tabbar" aria-label="Navigation"><a href="#res" data-g="res" style="--c:#e8308a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5A2 2 0 0 1 5 5.5h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M3 10.5h18"/></svg><span>Ressources</span></a><a href="#s5" data-g="s5" style="--c:#f8763f"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9.5L12 5l9.5 4.5L12 14z"/><path d="M6.5 11.8V16c0 1.4 2.5 2.8 5.5 2.8s5.5-1.4 5.5-2.8v-4.2"/><path d="M21.5 9.5v5.5"/><circle cx="21.5" cy="16.2" r="1"/></svg><span>Examens</span></a><a href="#s16" data-g="s16" style="--c:#2a9bb3"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M16 3v4M8 3v4M4 11h16"/></svg><span>Planning</span></a><button type="button" id="menubtn" aria-label="Sommaire" aria-expanded="false" aria-controls="sheet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></nav>
@@ -287,13 +287,11 @@ table,tbody,tr,td{display:block;width:100%!important}thead{display:none}tr{paddi
 <p>Manon suivra des cours d'<b>anglais</b> et d'<b>italien</b> à l'EPFC (enseignement pour adultes), de septembre 2027 à juin 2028, pour garder les allocations familiales après le 31 août 2027. Les études supérieures commencent ensuite en septembre 2028.</p>
 <p style="font-size: 14px; color: #6b6963">EPFC · avenue de l'Astronomie 19, 1210 Bruxelles (métro Madou) · 02 777 10 10, du lundi au vendredi, 9h–17h · <a href="https://www.epfc.eu/">epfc.eu</a> · <a href="https://www.epfc.eu/sinscrire-lepfc">inscriptions</a></p>
 <table>
-<thead><tr><th>Rentrée</th><th>Début des cours</th><th>Formules</th><th>Inscriptions</th></tr></thead>
+<thead><tr><th>Début des cours</th><th>Heures par semaine</th><th>Inscriptions</th></tr></thead>
 <tbody>
-<tr><td>Septembre 2026</td><td>7 septembre 2026</td><td>3, 6 ou 12 h/sem.</td><td>Terminées</td></tr>
-<tr><td>Novembre 2026</td><td>16 novembre 2026</td><td>6 ou 12 h/sem.</td><td>Terminées</td></tr>
-<tr style="background: #fff4fa"><td><b>Février 2027</b></td><td><b>1er février 2027</b></td><td>6 ou 12 h/sem.</td><td><b>En janvier 2027</b></td></tr>
-<tr><td>Avril 2027</td><td>19 avril 2027</td><td>12 h/sem.</td><td>Date à venir</td></tr>
-<tr><td>Septembre 2027</td><td>À venir</td><td>3, 6 ou 12 h/sem.</td><td>À venir</td></tr>
+<tr><td>1er février 2027</td><td>6 ou 12 h</td><td>En janvier 2027</td></tr>
+<tr><td>19 avril 2027</td><td>12 h</td><td>En mars 2027 (dates à venir)</td></tr>
+<tr style="background: #fff4fa"><td><b>Septembre 2027, pour Manon</b></td><td>3, 6 ou 12 h</td><td><b>Été 2027 (dates à venir)</b></td></tr>
 </tbody>
 </table>
 <div class="ch">
