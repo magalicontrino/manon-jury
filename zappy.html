@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cours Zappy et examens</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, family planning
+   IDEA a wall planner: one line per subject running from now to its exam day
+   PICTURE timeline Dec→March, four bars ending on a pink exam pin with date and hour
+   COLOUR white ground, ink, Manon's site pink #e8308a, soft grey for pauses
+   TYPE DM Sans + DM Mono for figures
+   LAYOUT title + total on top, timeline full width, then weekly hours, monthly cost, exam list */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16141a);--ink:light-dark(#1b1a1f,#f2eff4);--mute:light-dark(#6b6963,#a9a5ad);--line:light-dark(#e6e2dc,#33303a);--soft:light-dark(#f5f2ee,#211e26);--pink:#e8308a;--pinks:light-dark(#fbd3e6,#5a2140);--pause:light-dark(#ecebe8,#2a2730)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1100px;margin:0 auto}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;font-weight:700}
+h2{font-size:22px;letter-spacing:-.01em;margin:0 0 14px}
+.lead{color:var(--mute);margin:0;max-width:62ch}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.total{text-align:right}
+.total b{display:block;font:500 clamp(36px,6vw,56px)/1 "DM Mono",monospace;color:var(--pink);white-space:nowrap}
+.total span{color:var(--mute);font-size:14px}
+.num{font-family:"DM Mono",monospace;white-space:nowrap}
+.tl{margin-top:28px;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:130px minmax(0,1fr);gap:12px;align-items:center;min-height:62px;border-bottom:1px solid var(--line)}
+.row .lab{font-weight:700;line-height:1.2}
+.row .lab small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.track{position:relative;height:62px}
+.seg{position:absolute;top:19px;height:24px;border-radius:5px}
+.seg.z{background:var(--pinks)}
+.seg.p{background:repeating-linear-gradient(135deg,var(--pause) 0 6px,transparent 6px 12px);top:19px}
+.pin{position:absolute;top:8px;width:0}
+.pin i{position:absolute;left:-7px;top:16px;width:14px;height:14px;border-radius:50%;background:var(--pink);border:3px solid var(--bg)}
+.pin em{position:absolute;right:10px;top:-1px;font-style:normal;font-size:13px;white-space:nowrap;color:var(--ink);font-weight:700}
+.pin em.r{right:auto;left:10px}
+.axis{position:relative;height:26px;margin-left:142px;color:var(--mute);font-size:13px}
+.axis span{position:absolute;top:4px;white-space:nowrap}
+.axis span::before{content:"";position:absolute;left:0;top:-8px;height:6px;border-left:1px solid var(--mute)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:14px;font-size:14px;color:var(--mute)}
+.legend i{display:inline-block;width:22px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.wk{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content;gap:6px 12px;align-items:center;font-size:14px}
+.wk .bar{height:14px;border-radius:3px;background:var(--pink)}
+.mo{display:grid;gap:14px}
+.mo .m{display:grid;grid-template-columns:90px minmax(0,1fr) max-content;gap:12px;align-items:center}
+.mo .bar{height:28px;border-radius:4px;background:var(--pink)}
+.mo .m b{font-family:"DM Mono",monospace;font-weight:500}
+.note{font-size:14px;color:var(--mute);margin-top:14px}
+.ex{width:100%;border-collapse:collapse;font-size:15px}
+.ex th{text-align:left;font-size:13px;color:var(--mute);font-weight:500;padding:6px 8px;border-bottom:1px solid var(--line)}
+.ex td{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.ex tr.z td:first-child{border-left:4px solid var(--pink)}
+.ex tr.o td{color:var(--mute)}
+.day{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.day div{background:var(--soft);border-radius:8px;padding:14px 16px}
+.day b{display:block;font-family:"DM Mono",monospace;font-weight:500;color:var(--pink)}
+.scroll{overflow-x:auto}
+@media(max-width:720px){.cols{grid-template-columns:minmax(0,1fr)}.top{grid-template-columns:minmax(0,1fr)}.total{text-align:left}}
+@media(max-width:600px){.row{grid-template-columns:84px minmax(0,1fr)}.axis{margin-left:96px}.pin em{font-size:12px}.ex{font-size:13px}.ex td,.ex th{padding:6px 4px}}
+</style>
+</head><body>
+
+<section class="band"><div class="wrap">
+  <p style="margin:0 0 18px;font-size:15px"><a href="index.html" style="color:#b81d6c">← Retour au dossier de Manon</a></p>
+  <div class="top">
+    <div>
+      <h1>Cours Zappy et examens de Manon</h1>
+      <p class="lead">4 cours seule par mois, d'une heure, à 35 € l'heure (2 de maths, 1 d'histoire-géo, 1 de sciences). Le français se fait avec Mamie Régine. Chaque matière s'arrête le jour de son examen, donc les heures diminuent au fil des semaines.</p>
+      <p class="lead" style="margin-top:8px"><b style="color:var(--ink)">Simulation</b> : début le mardi 8 décembre, si Zappy accepte le projet.</p>
+      <p class="lead" style="margin-top:10px;padding:10px 14px;border-left:4px solid var(--pink);background:var(--soft);color:var(--ink)"><b>Attention</b> : Zappy a répondu le 5/12 qu'il faut au moins 2 h par semaine et par matière, avec un début possible en janvier. Avec leur règle, maths, histoire-géo et sciences coûteraient environ 2 380 € de décembre à mars (210 € par semaine). À discuter lors de la rencontre.</p>
+    </div>
+    <div class="total"><b id="tot"></b><span id="toth"></span></div>
+  </div>
+
+  <div class="tl" id="tl"></div>
+  <div class="axis" id="axis"></div>
+  <div class="legend">
+    <span><i style="background:var(--pinks)"></i>Cours Zappy</span>
+    <span><i style="background:repeating-linear-gradient(135deg,var(--pause) 0 4px,transparent 4px 8px);border:1px solid var(--line)"></i>Pause des fêtes</span>
+    <span><i style="background:var(--pink);width:12px;border-radius:50%"></i>Examen écrit</span>
+  </div>
+</div></section>
+
+<section class="band" style="background:var(--soft)"><div class="wrap cols">
+  <div>
+    <h2>Cours par mois</h2>
+    <div class="wk" id="wk"></div>
+  </div>
+  <div>
+    <h2>À payer chaque fin de mois</h2>
+    <div class="mo" id="mo"></div>
+    <p class="note">Payé par virement en fin de mois, sur relevé de Zappy. Pas de frais d'inscription ni d'engagement. Tarif du papier de Zappy, 35 € l'heure.</p>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Dates et heures des examens</h2>
+  <div class="scroll"><table class="ex">
+    <thead><tr><th>Date</th><th>Heure</th><th>Épreuve</th><th>Lieu</th></tr></thead>
+    <tbody id="ex"></tbody>
+  </table></div>
+  <p class="note">Arriver 30 minutes en avance. Les lignes roses sont les 3 matières suivies chez Zappy. On ne révise jamais la veille d'un examen.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Le temps d'études d'une semaine (idée)</h2>
+  <div class="day">
+    <div><b>4 cours par mois</b>Chez Zappy, 2 de maths, 1 d'histoire-géo, 1 de sciences (moins après chaque examen).</div>
+    <div><b>lun. au ven.</b>Révisions à la maison : la matière du prochain examen d'abord, exercices et fiches.</div>
+    <div><b>avec la famille</b>Français avec Mamie Régine. Mamie Régine et Tonton David font répéter et questionnent Manon.</div>
+    <div><b>à côté</b>Anglais avec Eve. Hôtellerie aux cours pratiques du jeudi.</div>
+  </div>
+</div></section>
+
+<script>
+{
+const P=35;
+const D=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
+const t0=D('2026-12-08'),t1=D('2027-03-28'),span=t1-t0;
+const pc=d=>((D(d)-t0)/span*100).toFixed(2)+'%';
+const pause=['2026-12-25','2027-01-04'];
+const subj=[
+ {n:'Maths',sub:'2 cours par mois',ex:'2027-02-16',lbl:'mar. 16 févr. · 9h00'},
+ {n:'Histoire-géo',ex:'2027-03-02',lbl:'mar. 2 mars · 9h00'},
+ {n:'Sciences',ex:'2027-03-23',lbl:'mar. 23 mars · 9h00'}
+];
+document.getElementById('tl').innerHTML=subj.map(s=>{
+  const late=true;
+  return `<div class="row"><div class="lab">${s.n}${s.sub?`<small>${s.sub}</small>`:''}</div><div class="track">
+   <div class="seg z" style="left:0;width:${pc(pause[0])}"></div>
+   <div class="seg p" style="left:${pc(pause[0])};width:calc(${pc(pause[1])} - ${pc(pause[0])})"></div>
+   <div class="seg z" style="left:${pc(pause[1])};width:calc(${pc(s.ex)} - ${pc(pause[1])})"></div>
+   <div class="pin" style="left:${pc(s.ex)}"><i></i><em class="${late?'':'r'}">${s.lbl}</em></div></div></div>`}).join('');
+const ticks=[['2026-12-08','8 déc.'],['2027-01-04','4 janv.'],['2027-02-01','1 févr.'],['2027-03-01','1 mars']];
+document.getElementById('axis').innerHTML=ticks.map(([d,l])=>`<span style="left:${pc(d)}">${l}</span>`).join('');
+const weeks=[
+ ['Décembre',4,'déc','2 maths, 1 histoire-géo, 1 sciences'],
+ ['Janvier',4,'jan','2 maths, 1 histoire-géo, 1 sciences'],
+ ['Février',4,'fev','2 maths avant le 16, 1 histoire-géo, 1 sciences'],
+ ['Mars',2,'mar','2 sciences avant le 23']
+];
+document.getElementById('wk').innerHTML=weeks.map(([w,h,k,d])=>`<span><b>${w}</b><br><small style="color:var(--mute)">${d}</small></span><div class="bar" style="width:${h*25}%"></div><span class="num">${h} cours · ${h*P} €</span>`).join('');
+const months=[['déc','Décembre'],['jan','Janvier'],['fev','Février'],['mar','Mars']].map(([k,l])=>[l,weeks.filter(w=>w[2]===k).reduce((a,w)=>a+w[1],0)*P]);
+const max=Math.max(...months.map(m=>m[1]));
+document.getElementById('mo').innerHTML=months.map(([l,v])=>`<div class="m"><span>${l}</span><div class="bar" style="width:${v/max*100}%"></div><b>${v} €</b></div>`).join('');
+const hrs=weeks.reduce((a,w)=>a+w[1],0);
+document.getElementById('tot').textContent=(hrs*P).toLocaleString('fr-BE')+' €';
+document.getElementById('toth').textContent=`${hrs} cours d'une heure, du mardi 8 décembre au 23 mars`;
+const ex=[
+ ['mar. 16 févr.','9h00','Mathématiques (écrit)','Siège des jurys, Bruxelles',1],
+ ['mer. 17 févr.','10h00','Rencontre obligatoire hôtellerie','IFC Jonfosse, Liège',0],
+ ['mar. 2 mars','9h00','Histoire-géographie (écrit)','Siège des jurys, Bruxelles',1],
+ ['lun. 15 mars','9h30','Français (écrit)','Aula Magna, Louvain-la-Neuve',0],
+ ['mar. 23 mars','9h00','Sciences (écrit)','Siège des jurys, Bruxelles',1],
+ ['mer. 24 mars','9h00','Hôtellerie : théorie','IFC Jonfosse, Liège',0],
+ ['mer. 14 avril','9h00','Anglais (écrit)','Siège des jurys, Bruxelles',0],
+ ['26 avril au 11 juin','sur convocation','Oraux d\'anglais et de français','Siège des jurys, Bruxelles',0],
+ ['jeu. 20 et ven. 21 mai','9h00','Hôtellerie : pratique','IFC Jonfosse, Liège',0]
+];
+document.getElementById('ex').innerHTML=ex.map(r=>`<tr class="${r[4]?'z':'o'}"><td class="num">${r[0]}</td><td class="num">${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('');
+}
+</script>
+
+</body></html>
