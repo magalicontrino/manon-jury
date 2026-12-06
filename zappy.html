@@ -65,7 +65,7 @@ h2{font-size:22px;letter-spacing:-.01em;margin:0 0 14px}
 </head><body>
 
 <section class="band"><div class="wrap">
-  <p style="margin:0 0 18px;font-size:15px"><a href="index.html" style="color:#b81d6c">← Retour au dossier de Manon</a></p>
+  <p style="margin:0 0 18px;font-size:15px"><a href="index.html" style="color:#b81d6c" target="_blank" rel="noopener">← Retour au dossier de Manon</a></p>
   <div class="top">
     <div>
       <h1>Cours Zappy et examens de Manon</h1>
@@ -165,4 +165,4 @@ document.getElementById('ex').innerHTML=ex.map(r=>`<tr class="${r[4]?'z':'o'}"><
 }
 </script>
 
-</body></html>
+<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href")||"";if(h.charAt(0)==="#"||a.target)return;a.target="_blank";a.rel="noopener";});</script></body></html>
