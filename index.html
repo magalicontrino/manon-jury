@@ -449,8 +449,8 @@ function send(s,d){var b=new URLSearchParams();b.append(E.m,'VISITE');b.append(E
 send(page+' · ouverture',info);
 var acts=[],t0=Date.now();
 document.addEventListener('click',function(ev){var el=ev.target.closest&&ev.target.closest('a,button,summary');if(!el||acts.length>=40)return;
- var txt=(el.getAttribute('aria-label')||(el.querySelector('b')||el).textContent).replace(/\s+/g,' ').trim().slice(0,40);if(!txt)return;
- var k=el.closest('.mbs')?'Matière ':el.closest('.tlb')?'Guide ':el.tagName==='SUMMARY'?'Ouvre ':el.tagName==='A'&&/notebooklm|notebook\.google/.test(el.href)?'Notebook ':'';
+ var txt=(el.getAttribute('aria-label')||(el.querySelector('b')||(el.closest('.gdch')&&el.querySelector('span'))||el).textContent).replace(/\s+/g,' ').trim().slice(0,40);if(!txt)return;
+ var k=el.closest('.mbs')?'Matière ':el.closest('.gdch')?'Guide · ':el.tagName==='SUMMARY'?'Ouvre ':el.tagName==='A'&&/notebooklm|notebook\.google/.test(el.href)?'Notebook ':'';
  acts.push(k+txt)},true);
 function bye(){if(!acts.length)return;var min=Math.max(1,Math.round((Date.now()-t0)/60000));send(page+' · ce qui a été ouvert',info+' | '+min+' min | '+acts.join(' → '));acts=[];t0=Date.now()}
 document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')bye()});
