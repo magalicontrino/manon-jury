@@ -227,7 +227,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!sheet.hidden){clos
 (function(){var bs=document.querySelectorAll('.mbs button'),ps=document.querySelectorAll('.sjp .sj');
 function show(m){bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.m===m?'true':'false')});ps.forEach(function(p){p.hidden=p.dataset.m!==m});try{localStorage.setItem('etudier-m',m)}catch(e){}}
 bs.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.m)})});
-var m=null;try{m=localStorage.getItem('etudier-m')}catch(e){}if(m&&document.querySelector('.sjp .sj[data-m="'+m+'"]'))show(m);})();
+var m=null;try{m=String(localStorage.getItem('etudier-m')||'').replace(/[^a-z]/g,'')}catch(e){}if(m&&document.querySelector('.sjp .sj[data-m="'+m+'"]'))show(m);})();
 </script>
 <script>
 (function(){
