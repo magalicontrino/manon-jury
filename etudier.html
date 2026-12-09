@@ -295,12 +295,97 @@ fetch('exercices.json',{cache:'no-cache'}).then(function(r){return r.json()}).th
 flush();
 })();
 </script>
-<script>(function(){var MAP={ma:[["ma","Écrit"]],sc:[["sc","Écrit"]],an:[["an","Écrit"],["ao","Oral"]],hg:[["hg","Écrit"]],fr:[["fe","Écrit"],["fo","Oral"]],ho:[["ht","Écrit de théorie"]]};
-function e(t){return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
-fetch("consignes.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(C){
-document.querySelectorAll(".sj[data-m]").forEach(function(p){var L=MAP[p.dataset.m],t=p.querySelector(".tls");if(!L||!t)return;
-var h="",src="";L.forEach(function(x){var c=C.ex[x[0]];if(!c)return;src=c.src;h+=(L.length>1?"<h4>"+x[1]+"</h4>":"")+c.g.map(function(g,k){return "<div class=\"cgq"+(k?"":" top")+"\"><b>"+e(g[0])+"</b><div class=\"cgl\">"+g[1].map(function(z){return "<p>"+e(z)+"</p>"}).join("")+"</div></div>"}).join("")});
-h+="<div class=\"cgq\"><b>Pour tous les examens</b><div class=\"cgl\">"+C.commun.map(function(z){return "<p>"+e(z)+"</p>"}).join("")+"</div></div><div class=\"cgs\">"+e(src)+".</div>";
-var d=document.createElement("details");d.className="cgd";d.innerHTML="<summary><span><b>Les consignes de l’examen</b><small>matériel, interdits, règles pour avoir tous les points</small></span></summary><div class=\"cgw\">"+h+"</div>";
-t.parentNode.insertBefore(d,t)})}).catch(function(){})})();</script>
+<style>
+.cgo{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;margin-top:14px;padding:14px 16px;border:2px solid #e8308a;border-radius:14px;background:#fff;color:#1b1b1b;font:inherit;text-align:left;cursor:pointer}
+.cgo:hover{background:#fff5fa}.cgo .k{display:block;font-family:'DM Mono',monospace;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#e8308a}
+.cgo b{display:block;font-size:17px;font-weight:600;margin-top:2px}.cgo small{display:block;font-size:13px;color:#8f1554;margin-top:2px}
+.cgo>i{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#e8308a;color:#fff}.cgo>i svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.cgm{font-family:'Outfit',-apple-system,'Segoe UI',Arial,sans-serif;color:#1b1b1b;position:fixed;inset:0;z-index:2000;background:rgba(27,27,27,.55);display:flex;align-items:center;justify-content:center;padding:16px}
+.cgm[hidden]{display:none}
+.cgb{position:relative;width:100%;max-width:680px;height:min(640px,100%);background:#fff;border-radius:22px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.25)}
+.cgh{display:flex;align-items:center;gap:12px;padding:16px 18px 10px}
+.cgh .t{flex:1;min-width:0}.cgh .t b{display:block;font-size:16px;font-weight:600}.cgh .t span{display:block;font-family:'DM Mono',monospace;font-size:12px;color:#6b6963}
+.cgx{flex:none;width:40px;height:40px;border-radius:50%;border:1.5px solid #e3dfd8;background:#fff;font-size:22px;line-height:1;color:#1b1b1b;cursor:pointer}
+.cgp{height:4px;background:#f3eef0;margin:0 18px;border-radius:4px;overflow:hidden}.cgp i{display:block;height:100%;width:0;background:#e8308a;border-radius:4px;transition:width .25s}
+.cgs{flex:1;overflow:auto;padding:22px 26px;display:flex;flex-direction:column}.cgin{margin:auto 0;display:flex;flex-direction:column}
+.cgs.anim{animation:cgin .25s ease}@keyframes cgin{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+.cgs.back{animation:cgback .25s ease}@keyframes cgback{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:none}}
+.cgl2{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;padding:6px 12px 6px 8px;border-radius:999px;font-size:13px;font-weight:600;background:#f3f1ed;color:#55534e}
+.cgl2 svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.cgl2.pk{background:#fde0ef;color:#a3125d}.cgl2.no{background:#fde4e4;color:#b42318}.cgl2.ok{background:#e3f3ea;color:#1e7a4c}
+.cgn{font-family:'DM Mono',monospace;font-size:12px;color:#6b6963;margin-top:14px}
+.cgbig{font-size:24px;line-height:1.38;font-weight:500;margin-top:10px;letter-spacing:-.01em}
+.cgli{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+.cgli li{display:flex;gap:12px;align-items:flex-start;font-size:18px;line-height:1.42;padding:12px 14px;border-radius:14px;background:#faf8f5}
+.cgli li i{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;margin-top:1px}
+.cgli li i svg{width:14px;height:14px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.cgli.ok li i{background:#1e7a4c}.cgli.no li i{background:#b42318}.cgli.nt li i{background:#e8308a}.cgli.nt li i b{width:7px;height:7px;border-radius:50%;background:#fff}
+.cgti{font-size:30px;font-weight:600;letter-spacing:-.02em;line-height:1.15;margin-top:12px}
+.cgsub{font-size:17px;color:#55534e;margin-top:10px;line-height:1.45}
+.cgsrc{font-size:13px;color:#6b6963;margin-top:18px}
+.cgf{display:flex;gap:10px;padding:12px 18px 18px;border-top:1px solid #f0ece6}
+.cgf button{flex:1;height:52px;border-radius:14px;font:inherit;font-size:16px;font-weight:600;cursor:pointer}
+.cgf .pv{background:#fff;border:1.5px solid #e3dfd8;color:#1b1b1b}.cgf .nx{background:#e8308a;border:0;color:#fff}
+.cgf button:disabled{opacity:.35;cursor:default}
+.cgend{display:grid;gap:10px;margin-top:22px}.cgend button{height:50px;border-radius:14px;font:inherit;font-size:16px;font-weight:600;cursor:pointer;border:1.5px solid #e3dfd8;background:#fff;color:#1b1b1b}.cgend button.pk{background:#e8308a;border-color:#e8308a;color:#fff}
+.cgall h4{font-size:18px;margin:22px 0 4px}.cgall h4:first-child{margin-top:0}.cgall .cgl2{margin-top:14px}.cgall .cgli li{font-size:16px;padding:10px 12px}
+@media (max-width:560px){.cgm{padding:0}.cgb{height:100%;max-width:none;border-radius:0}.cgbig{font-size:21px}.cgli li{font-size:16.5px}.cgti{font-size:26px}.cgs{padding:18px 20px}}
+</style>
+<div class="cgm" id="cgm" hidden role="dialog" aria-modal="true" aria-labelledby="cgmt"><div class="cgb">
+<div class="cgh"><div class="t"><b id="cgmt"></b><span id="cgmc"></span></div><button type="button" class="cgx" id="cgclose" aria-label="Fermer">&times;</button></div>
+<div class="cgp"><i id="cgbar"></i></div>
+<div class="cgs" id="cgslide" aria-live="polite"></div>
+<div class="cgf" id="cgfoot"><button type="button" class="pv" id="cgprev">Précédent</button><button type="button" class="nx" id="cgnext">Suivant</button></div>
+</div></div>
+<script>(function(){
+var MAP={ma:[["ma","Écrit"]],sc:[["sc","Écrit"]],an:[["an","Écrit"],["ao","Oral"]],hg:[["hg","Écrit"]],fr:[["fe","Écrit"],["fo","Oral"]],ho:[["ht","Écrit de théorie"]]};
+var NOM={ma:"Mathématiques",sc:"Sciences",an:"Anglais",hg:"Histoire-géographie",fr:"Français",ho:"Hôtellerie : théorie"};
+var IC={
+ pts:'<svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg>',
+ app:'<svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>',
+ int:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>',
+ der:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+ all:'<svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>',
+ go:'<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+ ok:'<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+ no:'<svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg>'};
+function e(t){return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+function kind(n){return n==="Pour avoir tous les points"?"pts":n==="Apporter"?"app":n==="Interdit"?"int":"der"}
+function pill(k,label){var c=k==="pts"?" pk":k==="int"?" no":k==="app"?" ok":"";return '<span class="cgl2'+c+'">'+IC[k]+e(label)+'</span>'}
+function list(k,items){var c=k==="app"?"ok":k==="int"?"no":"nt",i=k==="app"?IC.ok:k==="int"?IC.no:"<b></b>";return '<ul class="cgli '+c+'">'+items.map(function(z){return "<li><i>"+i+"</i><span>"+e(z)+"</span></li>"}).join("")+"</ul>"}
+var C=null,S=[],cur=0,subj="",lastBtn=null;
+var M=document.getElementById("cgm"),SL=document.getElementById("cgslide"),BAR=document.getElementById("cgbar"),PV=document.getElementById("cgprev"),NX=document.getElementById("cgnext"),FT=document.getElementById("cgfoot");
+function build(m){var L=MAP[m],s=[];
+ L.forEach(function(x){var c=C.ex[x[0]];if(!c)return;var tag=L.length>1?x[1]+" · ":"";
+  s.push({h:'<span class="cgl2 pk">'+IC.pts+e(x[1])+'</span><div class="cgti">'+e(NOM[m])+'</div><div class="cgsub">Les consignes officielles de l’examen, une par une. Lis-les bien : elles font gagner des points.</div><div class="cgsrc">'+e(c.src)+'.</div>'});
+  c.g.forEach(function(g){var k=kind(g[0]);
+   if(k==="pts"){g[1].forEach(function(z,j){s.push({h:pill(k,tag+g[0])+'<div class="cgn">'+(j+1)+" sur "+g[1].length+'</div><div class="cgbig">'+e(z)+"</div>"})})}
+   else s.push({h:pill(k,tag+g[0])+list(k,g[1])})})});
+ s.push({h:pill("der","Pour tous les examens")+list("der",C.commun)});
+ s.push({end:1,h:'<span class="cgl2 ok">'+IC.ok+'Terminé</span><div class="cgti">Tu as tout vu.</div><div class="cgsub">Relis ces consignes la veille de l’examen. Le matin, vérifie ton sac avec la diapo « Apporter ».</div><div class="cgend"><button type="button" class="pk" data-cg="all">Tout voir sur une page</button><button type="button" data-cg="again">Recommencer</button><button type="button" data-cg="close">Fermer</button></div>'});
+ return s}
+function allPage(m){var L=MAP[m],h='<div class="cgall">';
+ L.forEach(function(x){var c=C.ex[x[0]];if(!c)return;if(L.length>1)h+="<h4>"+e(x[1])+"</h4>";c.g.forEach(function(g){var k=kind(g[0]);h+=pill(k,g[0])+list(k,g[1])})});
+ h+=pill("der","Pour tous les examens")+list("der",C.commun)+'<div class="cgend"><button type="button" class="pk" data-cg="again">Revoir en diapos</button><button type="button" data-cg="close">Fermer</button></div></div>';return h}
+function show(i,dir){cur=Math.max(0,Math.min(S.length-1,i));SL.innerHTML="<div class=\"cgin\">"+S[cur].h+"</div>";SL.scrollTop=0;
+ SL.className="cgs";void SL.offsetWidth;SL.className="cgs "+(dir<0?"back":"anim");
+ BAR.style.width=((cur+1)/S.length*100)+"%";document.getElementById("cgmc").textContent=(cur+1)+" / "+S.length;
+ PV.disabled=cur===0;NX.textContent=cur===0?"Commencer":"Suivant";FT.style.display=S[cur].end?"none":"flex"}
+function open(m,btn){if(!C)return;subj=m;lastBtn=btn;S=build(m);document.getElementById("cgmt").textContent="Les consignes · "+NOM[m];
+ BAR.style.transition="none";BAR.style.width="0";M.hidden=false;document.documentElement.style.overflow="hidden";void BAR.offsetWidth;BAR.style.transition="";show(0,1);document.getElementById("cgclose").focus()}
+function close(){M.hidden=true;document.documentElement.style.overflow="";if(lastBtn)lastBtn.focus()}
+PV.onclick=function(){show(cur-1,-1)};NX.onclick=function(){show(cur+1,1)};
+document.getElementById("cgclose").onclick=close;
+M.addEventListener("click",function(ev){if(ev.target===M)return close();var b=ev.target.closest("[data-cg]");if(!b)return;var a=b.dataset.cg;
+ if(a==="close")close();else if(a==="again")show(0,-1);else if(a==="all"){SL.innerHTML="<div class=\"cgin\">"+allPage(subj)+"</div>";SL.className="cgs anim";SL.scrollTop=0;FT.style.display="none";BAR.style.width="100%";document.getElementById("cgmc").textContent="Tout sur une page"}});
+document.addEventListener("keydown",function(ev){if(M.hidden)return;if(ev.key==="Escape")close();else if(ev.key==="ArrowRight"&&FT.style.display!=="none")show(cur+1,1);else if(ev.key==="ArrowLeft")show(cur-1,-1)});
+var tx=null;SL.addEventListener("touchstart",function(ev){tx=ev.touches[0].clientX},{passive:true});
+SL.addEventListener("touchend",function(ev){if(tx===null)return;var dx=ev.changedTouches[0].clientX-tx;tx=null;if(Math.abs(dx)<50)return;if(dx<0&&FT.style.display!=="none")show(cur+1,1);else if(dx>0)show(cur-1,-1)},{passive:true});
+fetch("consignes.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(j){C=j;
+ document.querySelectorAll(".sj[data-m]").forEach(function(p){var m=p.dataset.m,t=p.querySelector(".tls");if(!MAP[m]||!t||p.querySelector(".cgo"))return;
+  var n=build(m).length;var b=document.createElement("button");b.type="button";b.className="cgo";
+  b.innerHTML='<span><span class="k">Avant l’examen</span><b>Les consignes de l’examen</b><small>'+n+' diapos · matériel, interdits, règles pour avoir tous les points</small></span><i>'+IC.go+'</i>';
+  b.onclick=function(){open(m,b)};t.parentNode.insertBefore(b,t)})}).catch(function(){});
+})();</script>
+
 </body></html>
