@@ -110,6 +110,44 @@ details.plus{margin-top:150px;border-top:2px solid #1b1b1b}details.plus>summary{
 .sjp{margin-top:18px}
 .sjp .sj[hidden]{display:none}
 .hd#notes{margin-top:110px!important}
+.exp{margin-top:18px}
+.exc{border:1px solid #e3dfd8;border-top:6px solid var(--c,#e8308a);border-radius:16px;padding:18px 18px 20px;background:#fff}
+.exc h3{margin:4px 0 0;font-size:21px;font-weight:600;letter-spacing:-.01em}
+.exc .sjd{display:block;margin-top:4px}
+.exl{display:grid;gap:10px;margin-top:14px}
+.exs{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;padding:14px 16px;border-radius:14px;border:0;background:#fde0ef;font:inherit;color:#1b1b1b;cursor:pointer}
+.exs:hover{background:#fbc9e2}
+.exs b{display:block;font-size:16.5px;font-weight:600}
+.exs small{display:block;font-size:13.5px;color:#8f1554;margin-top:2px}
+.exs .sc2{flex:none;font:500 14px 'DM Mono',monospace;background:#fff;border-radius:9px;padding:6px 10px}
+.qz .qtop{display:flex;justify-content:space-between;align-items:center;gap:10px;font:500 12.5px 'DM Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:#6b6963}
+.qz .qbar{height:6px;border-radius:6px;background:#f0ede8;margin-top:10px;overflow:hidden}
+.qz .qbar i{display:block;height:100%;background:#e8308a;border-radius:6px}
+.qz .qq{font-size:18px;line-height:1.5;margin:18px 0 0;font-weight:500}
+.qz svg.gr{display:block;width:100%;max-width:420px;height:auto;margin-top:14px;background:#faf9f7;border-radius:12px}
+.qz .qin{display:flex;gap:8px;align-items:center;margin-top:16px;flex-wrap:wrap}
+.qz input{flex:1;min-width:140px;max-width:240px;height:50px;border:1.5px solid #d8d4cd;border-radius:12px;padding:0 14px;font:500 18px 'Outfit',sans-serif}
+.qz input:focus{outline:none;border-color:#1b1b1b}
+.qz .un{font-size:16px;color:#6b6963}
+.qz .chs{display:grid;gap:8px;margin-top:16px}
+.qz .ch{text-align:left;padding:13px 16px;border-radius:12px;border:1.5px solid #e3dfd8;background:#fff;font:500 16.5px 'Outfit',sans-serif;cursor:pointer;color:#1b1b1b}
+.qz .ch[aria-pressed="true"]{border-color:#1b1b1b;background:#f3f1ed}
+.qz .ch.ok{border-color:#3f9a72;background:#e3f4ea}
+.qz .ch.ko{border-color:#d64545;background:#fbe9e9}
+.qz .act{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}
+.qz .bt{height:48px;padding:0 20px;border-radius:14px;border:0;background:#e8308a;color:#fff;font:600 16px 'Outfit',sans-serif;cursor:pointer}
+.qz .bt.sec{background:#f0ede8;color:#1b1b1b}
+.qz .bt:disabled{opacity:.4;cursor:default}
+.qz .fb{margin-top:16px;border-radius:14px;padding:14px 16px;font-size:15.5px;line-height:1.55}
+.qz .fb.ok{background:#e3f4ea}
+.qz .fb.ko{background:#fbe9e9}
+.qz .fb b{display:block;font-size:16.5px;margin-bottom:4px}
+.qz .big{font-size:48px;font-weight:600;letter-spacing:-.02em;margin:10px 0 0}
+.qz .rcp{margin-top:16px;display:grid;gap:6px}
+.qz .rcp div{display:flex;gap:10px;font-size:15px;line-height:1.4;padding:8px 0;border-bottom:1px solid #f0ede8}
+.qz .rcp i{flex:none;width:22px;height:22px;border-radius:50%;font-style:normal;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;color:#fff;background:#3f9a72}
+.qz .rcp i.ko{background:#d64545}
+.qz .sv{font-size:13.5px;color:#6b6963;margin-top:12px}
 .sjg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:24px}
 .sj{position:relative;display:flex;flex-direction:column;gap:6px;border:1px solid #e3dfd8;border-top:6px solid var(--c);border-radius:16px;padding:18px 18px 20px;color:#1b1b1b;text-decoration:none;background:#fff}
 a.sj:hover{color:#1b1b1b;border-color:#1b1b1b;border-top-color:var(--c);box-shadow:0 6px 20px rgba(0,0,0,.08)}
@@ -140,21 +178,21 @@ a.sj:hover{color:#1b1b1b;border-color:#1b1b1b;border-top-color:var(--c);box-shad
 <div style="width: 100%; max-width: 860px; margin: 0 auto; box-sizing: border-box; padding: clamp(24px, 6vw, 72px); font-family: 'Outfit', -apple-system, 'Segoe UI', Arial, sans-serif; color: #1b1b1b; background: #fff">
 
 <h1 style="margin: 0; font-size: 42px; line-height: 1.05; font-weight: 600; letter-spacing: -.025em">Étudier</h1>
-<div class="src" role="group" aria-label="Type de contenu"><button type="button" aria-pressed="true">Notebook</button></div>
+<div class="src" role="group" aria-label="Type de contenu"><button type="button" data-v="ex" aria-pressed="true">Exercices</button><button type="button" data-v="nb" aria-pressed="false">Notebook</button></div>
 
-<div class="mbs" role="group" aria-label="Choisir la matière"><button type="button" data-m="ma" style="--c:#e8308a" aria-pressed="true"><i></i>Maths</button><button type="button" data-m="fr" style="--c:#fd8fd0" aria-pressed="false"><i></i>Français</button><button type="button" data-m="sc" style="--c:#6fc7d9" aria-pressed="false"><i></i>Sciences</button><button type="button" data-m="hg" style="--c:#6cb392" aria-pressed="false"><i></i>Histoire-géo</button><button type="button" data-m="ho" style="--c:#f8763f" aria-pressed="false"><i></i>Hôtellerie</button><button type="button" data-m="an" style="--c:#f5c542" aria-pressed="false"><i></i>Anglais</button><button type="button" data-m="nl" style="--c:#7b61c9" aria-pressed="false"><i></i>Néerlandais</button></div>
-<div class="sjp">
+<div class="mbs" role="group" aria-label="Choisir la matière"><button type="button" data-m="ma" style="--c:#e8308a" aria-pressed="true"><i></i>Maths</button><button type="button" data-m="sc" style="--c:#6fc7d9" aria-pressed="false"><i></i>Sciences</button><button type="button" data-m="an" style="--c:#f5c542" aria-pressed="false"><i></i>Anglais</button><button type="button" data-m="hg" style="--c:#6cb392" aria-pressed="false"><i></i>Histoire-géo</button><button type="button" data-m="fr" style="--c:#fd8fd0" aria-pressed="false"><i></i>Français</button><button type="button" data-m="ho" style="--c:#f8763f" aria-pressed="false"><i></i>Hôtellerie</button></div>
+<div class="exp" id="exbox" aria-live="polite"></div>
+<div class="sjp" hidden>
 <div data-m="ma" class="sj on" style="--c:#e8308a"><span class="sjs">Prêt</span><h3>Mathématiques</h3><span class="sjd">Écrit le mardi 16 février</span><div class="tls"><a class="tl" href="https://notebooklm.google.com/notebook/db4a2ec0-eb62-4dcc-b980-9c5c88ca6175/artifact/c5492802-2fb5-4c9f-be74-df9c0745e7e6" target="_blank" rel="noopener"><span><b>Quiz de test</b><small>28 questions</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="tl" href="https://notebooklm.google.com/notebook/db4a2ec0-eb62-4dcc-b980-9c5c88ca6175/artifact/d45c56e2-5794-4038-96a9-7d32c5f5511c" target="_blank" rel="noopener"><span><b>Fiches</b><small>40 cartes à retourner</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="tl" href="https://notebooklm.google.com/notebook/db4a2ec0-eb62-4dcc-b980-9c5c88ca6175/artifact/5db126ab-3094-4aba-bda8-adb0f749f0b9" target="_blank" rel="noopener"><span><b>Carte mentale</b><small>tout le programme</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="tl" href="https://notebooklm.google.com/notebook/db4a2ec0-eb62-4dcc-b980-9c5c88ca6175/artifact/e474998a-40c4-4046-84ac-476f1b276755" target="_blank" rel="noopener"><span><b>Résumé audio</b><small>18 minutes, comme un podcast</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="tl" href="https://notebooklm.google.com/notebook/db4a2ec0-eb62-4dcc-b980-9c5c88ca6175/artifact/2a6709f6-b866-4769-85e3-845cfcf3e365" target="_blank" rel="noopener"><span><b>Résumé vidéo</b><small>7 minutes</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="tl" href="https://notebooklm.google.com/notebook/db4a2ec0-eb62-4dcc-b980-9c5c88ca6175/artifact/d8dc43ed-054a-4b88-8210-10d19a87229a" target="_blank" rel="noopener"><span><b>Guide de révision</b><small>cours complet, pas à pas</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="tl" href="https://notebooklm.google.com/notebook/db4a2ec0-eb62-4dcc-b980-9c5c88ca6175/artifact/8e13f0be-8960-4634-9fb0-c631d8c36ce0" target="_blank" rel="noopener"><span><b>Aide-mémoire</b><small>les formules sur une page</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><a class="go" href="https://notebooklm.google.com/notebook/db4a2ec0-eb62-4dcc-b980-9c5c88ca6175" target="_blank" rel="noopener">Tout le notebook <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-<div hidden data-m="fr" class="sj" style="--c:#fd8fd0"><span class="sjs off">Bientôt</span><h3>Français</h3><span class="sjd">Écrit le lundi 15 mars, oral entre avril et juin</span><span class="sjw">Le notebook sera créé avec les consignes officielles de la matière.</span></div>
 <div hidden data-m="sc" class="sj" style="--c:#6fc7d9"><span class="sjs off">Bientôt</span><h3>Sciences</h3><span class="sjd">Écrit le mardi 23 mars</span><span class="sjw">Le notebook sera créé avec les consignes officielles de la matière.</span></div>
-<div hidden data-m="hg" class="sj" style="--c:#6cb392"><span class="sjs off">Bientôt</span><h3>Histoire-géographie</h3><span class="sjd">Écrit le mardi 2 mars</span><span class="sjw">Le notebook sera créé avec les consignes officielles de la matière.</span></div>
-<div hidden data-m="ho" class="sj" style="--c:#f8763f"><span class="sjs off">Bientôt</span><h3>Hôtellerie : théorie</h3><span class="sjd">Écrit le mercredi 24 mars</span><span class="sjw">Le notebook sera créé avec les consignes officielles de la matière.</span></div>
 <div hidden data-m="an" class="sj" style="--c:#f5c542"><span class="sjs off">Bientôt</span><h3>Anglais</h3><span class="sjd">Écrit le mercredi 14 avril, oral entre avril et mai</span><span class="sjw">Le notebook sera créé avec les consignes officielles de la matière.</span></div>
-<div hidden data-m="nl" class="sj" style="--c:#7b61c9"><span class="sjs off">Bientôt</span><h3>Néerlandais</h3><span class="sjd">Écrit et oral, date à venir</span><span class="sjw">Le notebook sera créé avec les consignes officielles de la matière.</span></div>
+<div hidden data-m="hg" class="sj" style="--c:#6cb392"><span class="sjs off">Bientôt</span><h3>Histoire-géographie</h3><span class="sjd">Écrit le mardi 2 mars</span><span class="sjw">Le notebook sera créé avec les consignes officielles de la matière.</span></div>
+<div hidden data-m="fr" class="sj" style="--c:#fd8fd0"><span class="sjs off">Bientôt</span><h3>Français</h3><span class="sjd">Écrit le lundi 15 mars, oral entre avril et juin</span><span class="sjw">Le notebook sera créé avec les consignes officielles de la matière.</span></div>
+<div hidden data-m="ho" class="sj" style="--c:#f8763f"><span class="sjs off">Bientôt</span><h3>Hôtellerie : théorie</h3><span class="sjd">Écrit le mercredi 24 mars</span><span class="sjw">Le notebook sera créé avec les consignes officielles de la matière.</span></div>
 </div>
 
 <div class="hd" id="notes"><span class="n" style="background: #fde0ef">02</span><h2>Les notes</h2></div>
-<p>Après chaque quiz ou exercice, envoie une photo de ta note ou de ta copie à Mag. La note est ajoutée ici pour suivre les progrès.</p>
+<p>Les notes des exercices s’enregistrent toutes seules. Le bilan est mis à jour chaque nuit.</p>
 <div class="nt">
 <div class="ntr"><span>Matière</span><span class="wh">Exercice</span><span class="sc">Note</span></div>
 <div class="ntr"><span>Mathématiques</span><span class="wh">Quiz de test, 28 questions</span><span class="sc wait">Pas encore fait</span></div>
@@ -162,11 +200,11 @@ a.sj:hover{color:#1b1b1b;border-color:#1b1b1b;border-top-color:var(--c);box-shad
 
 <div class="hd" id="comment"><span class="n" style="background: #fde0ef">03</span><h2>Comment ça marche</h2></div>
 <div class="stp">
-<div>Ouvre le notebook de la matière et commence par le quiz. Rater des questions n'est pas grave, ça sert à voir où tu en es.</div>
-<div>Envoie à Mag une photo de ta note et des questions ratées.</div>
-<div>Pour les exercices sur papier, écris toujours le calcul en entier, comme à l'examen, et arrondis au centième. Envoie la photo de ta feuille.</div>
-<div>Claude corrige comme un examinateur et prépare de nouveaux exercices sur ce qui coince.</div>
-<div>Tu peux aussi poser tes questions au notebook, dans la zone du milieu. Par exemple « explique-moi la médiane ».</div>
+<div>Choisis une matière et fais une série d’exercices. Rater des questions n’est pas grave, ça sert à voir où tu en es.</div>
+<div>Après chaque réponse, la correction s’affiche avec la méthode. Lis-la, c’est comme ça qu’on progresse.</div>
+<div>Ta note s’enregistre toute seule. Chaque nuit, Claude prépare de nouveaux exercices sur ce qui coince.</div>
+<div>Pour apprendre, passe sur « Notebook » : vidéo, podcast, fiches et carte mentale.</div>
+<div>Pour les exercices sur papier, écris toujours le calcul en entier, comme à l’examen, et envoie la photo de ta feuille à Mag.</div>
 </div>
 
 <div class="pad"></div>
@@ -184,5 +222,70 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!sheet.hidden){clos
 function show(m){bs.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.m===m?'true':'false')});ps.forEach(function(p){p.hidden=p.dataset.m!==m});try{localStorage.setItem('etudier-m',m)}catch(e){}}
 bs.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.m)})});
 var m=null;try{m=localStorage.getItem('etudier-m')}catch(e){}if(m&&document.querySelector('.sjp .sj[data-m="'+m+'"]'))show(m);})();
+</script>
+<script>
+(function(){
+var FORM='https://docs.google.com/forms/d/e/1FAIpQLSe0EnUArf1Typb2JvPudjYv4bhKDMrjpSTDlnRfS3nD7oWWoQ/formResponse';
+var E={m:'entry.1589154551',s:'entry.196029401',n:'entry.1828944994',d:'entry.1668450639'};
+var NOMS={ma:'Maths',sc:'Sciences',an:'Anglais',hg:'Histoire-géo',fr:'Français',ho:'Hôtellerie'};
+var COL={ma:'#e8308a',fr:'#fd8fd0',sc:'#6fc7d9',hg:'#6cb392',ho:'#f8763f',an:'#f5c542',nl:'#7b61c9'};
+var box=document.getElementById('exbox'),DATA=null,cur='ma',view='ex';
+function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function ls(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
+function send(f){var b=new URLSearchParams();b.append(E.m,f.m);b.append(E.s,f.s);b.append(E.n,f.n);b.append(E.d,f.d);
+ return fetch(FORM,{method:'POST',mode:'no-cors',body:b}).then(function(){return true}).catch(function(){var q=ls('ex-queue')||[];q.push(f);ls('ex-queue',q);return false})}
+function flush(){var q=ls('ex-queue')||[];if(!q.length)return;ls('ex-queue',[]);q.forEach(send)}
+function graph(g){var W=420,H=230,L=46,R=14,T=14,B=40,x0=g.x[0],x1=g.x[g.x.length-1],ym=g.ymax;
+ function X(v){return L+(v-x0)/(x1-x0)*(W-L-R)}function Y(v){return T+(1-v/ym)*(H-T-B)}
+ var o='<svg class="gr" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Graphique">';
+ for(var v=0;v<=ym;v+=g.ystep){o+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="#e3dfd8"/><text x="'+(L-8)+'" y="'+(Y(v)+4)+'" font-size="12" text-anchor="end" fill="#6b6963">'+v+'</text>'}
+ g.x.forEach(function(v){o+='<line x1="'+X(v)+'" x2="'+X(v)+'" y1="'+T+'" y2="'+(H-B)+'" stroke="#efece7"/><text x="'+X(v)+'" y="'+(H-B+18)+'" font-size="12" text-anchor="middle" fill="#6b6963">'+v+'</text>'});
+ o+='<polyline fill="none" stroke="#e8308a" stroke-width="3" stroke-linejoin="round" points="'+g.x.map(function(v,i){return X(v)+','+Y(g.y[i])}).join(' ')+'"/>';
+ g.x.forEach(function(v,i){o+='<circle cx="'+X(v)+'" cy="'+Y(g.y[i])+'" r="4" fill="#e8308a"/>'});
+ o+='<text x="'+(W-R)+'" y="'+(H-6)+'" font-size="12" text-anchor="end" fill="#1b1b1b">'+esc(g.xl)+'</text><text x="'+L+'" y="'+(T-2)+'" font-size="12" fill="#1b1b1b" dy="-0">'+esc(g.yl)+'</text></svg>';return o}
+function num(t,proba){t=String(t).trim().replace(/\s|€|h|menus|couverts/gi,'').replace(/,/g,'.');var pc=/%$/.test(t);t=t.replace('%','');var v;
+ if(t.indexOf('/')>0){var a=t.split('/');v=parseFloat(a[0])/parseFloat(a[1])}else v=parseFloat(t);if(isNaN(v))return null;
+ if(proba&&(pc||(v>1&&v<=100)))v=v/100;return v}
+function list(){var ser=(DATA&&DATA[cur])||[];var res=ls('ex-res')||{};
+ var o='<div class="exc" style="--c:'+COL[cur]+'"><span class="sjs'+(ser.length?'':' off')+'">'+(ser.length?'Exercices':'Bientôt')+'</span><h3>'+NOMS[cur]+'</h3>';
+ if(!ser.length){o+='<span class="sjw">Les exercices de cette matière arrivent bientôt.</span></div>';box.innerHTML=o;return}
+ o+='<div class="exl">'+ser.slice().reverse().map(function(z){var r=res[z.id];return '<button type="button" class="exs" data-id="'+z.id+'"><span><b>'+esc(z.titre)+'</b><small>'+z.questions.length+' questions'+(r?' · déjà faite':'')+'</small></span>'+(r?'<span class="sc2">'+r+'</span>':'<span class="sc2">Commencer</span>')+'</button>'}).join('')+'</div></div>';
+ box.innerHTML=o;box.querySelectorAll('.exs').forEach(function(b){b.addEventListener('click',function(){start(ser.filter(function(z){return z.id===b.dataset.id})[0])})})}
+function start(z){var i=0,ok=[],given=[],t0=Date.now();
+ function show(){var q=z.questions[i],o='<div class="exc qz" style="--c:'+COL[cur]+'"><div class="qtop"><span>'+esc(q.uaa)+'</span><span>'+(i+1)+' / '+z.questions.length+'</span></div><div class="qbar"><i style="width:'+(i/z.questions.length*100)+'%"></i></div>';
+  o+='<p class="qq">'+esc(q.q)+'</p>'+(q.graph?graph(q.graph):'');
+  if(q.type==='choix')o+='<div class="chs">'+q.choix.map(function(c,k){return '<button type="button" class="ch" data-k="'+k+'" aria-pressed="false">'+esc(c)+'</button>'}).join('')+'</div>';
+  else o+='<div class="qin"><input inputmode="decimal" autocomplete="off" placeholder="Ta réponse" aria-label="Ta réponse">'+(q.unite?'<span class="un">'+esc(q.unite)+'</span>':'')+'</div>';
+  o+='<div class="act"><button type="button" class="bt" id="qv" disabled>Vérifier</button><button type="button" class="bt sec" id="qx">Arrêter</button></div><div id="qf"></div></div>';
+  box.innerHTML=o;box.scrollIntoView({block:'start',behavior:'smooth'});
+  var sel=null,inp=box.querySelector('input'),qv=box.querySelector('#qv');
+  if(inp){inp.addEventListener('input',function(){qv.disabled=!inp.value.trim()});inp.addEventListener('keydown',function(e){if(e.key==='Enter'&&!qv.disabled)qv.click()});setTimeout(function(){inp.focus({preventScroll:true})},300)}
+  box.querySelectorAll('.ch').forEach(function(b){b.addEventListener('click',function(){if(qv.dataset.done)return;sel=+b.dataset.k;box.querySelectorAll('.ch').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});qv.disabled=false})});
+  box.querySelector('#qx').addEventListener('click',list);
+  qv.addEventListener('click',function(){if(qv.dataset.done){i++;if(i<z.questions.length)show();else end();return}
+   var good,txt;if(q.type==='choix'){good=sel===q.rep;txt=q.choix[sel];box.querySelectorAll('.ch').forEach(function(x){var k=+x.dataset.k;if(k===q.rep)x.classList.add('ok');else if(k===sel)x.classList.add('ko')})}
+   else{txt=inp.value.trim();var v=num(txt,q.type==='proba');var tol=q.tol||(q.type==='proba'?0.006:0.011);good=v!==null&&Math.abs(v-q.rep)<=tol;inp.disabled=true}
+   ok.push(good);given.push(txt);
+   box.querySelector('#qf').innerHTML='<div class="fb '+(good?'ok':'ko')+'"><b>'+(good?'Bravo, c’est juste.':'Pas tout à fait.')+'</b>'+esc(q.corr)+'</div>';
+   qv.dataset.done=1;qv.textContent=i+1<z.questions.length?'Question suivante':'Voir ma note'})}
+ function end(){var n=ok.filter(Boolean).length,N=z.questions.length,note=n+'/'+N,min=Math.max(1,Math.round((Date.now()-t0)/60000));
+  var res=ls('ex-res')||{};res[z.id]=note;ls('ex-res',res);
+  var det=z.questions.map(function(q,k){return 'Q'+(k+1)+' '+(ok[k]?'juste':'faux (a répondu '+given[k]+')')+' ['+q.uaa+']'}).join(' | ')+' | durée '+min+' min';
+  var o='<div class="exc qz" style="--c:'+COL[cur]+'"><div class="qtop"><span>'+esc(z.titre)+'</span><span>Terminé</span></div><p class="big">'+note+'</p><p>'+(n>=N*0.8?'Très bien, continue comme ça.':n>=N/2?'C’est un bon début. On va retravailler ce qui coince.':'Pas grave, c’est fait pour voir où tu en es. On va reprendre ça ensemble.')+'</p>';
+  o+='<div class="rcp">'+z.questions.map(function(q,k){return '<div><i class="'+(ok[k]?'':'ko')+'">'+(ok[k]?'✓':'✗')+'</i><span>'+esc(q.q.length>90?q.q.slice(0,88)+'…':q.q)+'</span></div>'}).join('')+'</div>';
+  o+='<p class="sv" id="sv">Enregistrement…</p><div class="act"><button type="button" class="bt" id="qr">Recommencer</button><button type="button" class="bt sec" id="ql">Retour aux séries</button></div></div>';
+  box.innerHTML=o;box.scrollIntoView({block:'start',behavior:'smooth'});
+  box.querySelector('#qr').addEventListener('click',function(){start(z)});box.querySelector('#ql').addEventListener('click',list);
+  send({m:NOMS[cur],s:z.titre,n:note,d:det}).then(function(x){var e=document.getElementById('sv');if(e)e.textContent=x?'Résultat enregistré.':'Pas de connexion : le résultat sera envoyé plus tard.'})}
+ show()}
+function setView(v){view=v;document.querySelectorAll('.src button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===v?'true':'false')});
+ document.querySelector('.sjp').hidden=v!=='ex'?false:true;box.hidden=v!=='ex';if(v==='ex')list();try{localStorage.setItem('etudier-v',v)}catch(e){}}
+document.querySelectorAll('.src button').forEach(function(b){b.addEventListener('click',function(){setView(b.dataset.v)})});
+document.querySelectorAll('.mbs button').forEach(function(b){b.addEventListener('click',function(){cur=b.dataset.m;if(view==='ex')list()})});
+try{cur=localStorage.getItem('etudier-m')||'ma'}catch(e){}
+var v0='ex';try{v0=localStorage.getItem('etudier-v')||'ex'}catch(e){}
+fetch('exercices.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){DATA=d;setView(v0)}).catch(function(){DATA={};setView(v0)});
+flush();
+})();
 </script>
 </body></html>
