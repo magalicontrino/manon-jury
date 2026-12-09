@@ -430,4 +430,31 @@ document.addEventListener("click",function(e){var b=e.target.closest&&e.target.c
  if(e.target.closest&&e.target.closest("[data-close]"))dlg.close()});
 document.getElementById("xclose").onclick=function(){dlg.close()};
 dlg.addEventListener("click",function(e){if(e.target===dlg)dlg.close()});
-})();</script></body></html>
+})();</script><script>
+(function(){
+var FORM='https://docs.google.com/forms/d/e/1FAIpQLSe0EnUArf1Typb2JvPudjYv4bhKDMrjpSTDlnRfS3nD7oWWoQ/formResponse';
+var E={m:'entry.1589154551',s:'entry.196029401',n:'entry.1828944994',d:'entry.1668450639'};
+var page=/etudier/.test(location.pathname)?'Étudier':/zappy/.test(location.pathname)?'Zappy':'Accueil';
+function off(){try{return localStorage.getItem('visite-off')==='1'}catch(e){return false}}
+if(/[?&#]moi\b/.test(location.search+location.hash)){try{localStorage.setItem('visite-off','1')}catch(e){}
+ var t=document.createElement('div');t.textContent='C’est noté : vos visites sur cet appareil ne sont plus comptées.';
+ t.style.cssText='position:fixed;left:50%;top:18px;transform:translateX(-50%);z-index:3000;background:#1b1b1b;color:#fff;padding:12px 18px;border-radius:10px;font:500 15px Outfit,Arial,sans-serif;max-width:90vw;text-align:center';
+ document.body.appendChild(t);setTimeout(function(){t.remove()},5000)}
+if(off())return;
+var w=Math.min(screen.width,screen.height),ua=navigator.userAgent,app=window.matchMedia&&matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+var dev=/iPad|Tablet/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1)||(/Android/.test(ua)&&!/Mobile/.test(ua))?'tablette':/Mobi|iPhone|Android/i.test(ua)||w<600?'téléphone':'ordinateur';
+var info=dev+(app?' (raccourci)':'');
+function send(s,d){var b=new URLSearchParams();b.append(E.m,'VISITE');b.append(E.s,s);b.append(E.n,'');b.append(E.d,d);
+ try{fetch(FORM,{method:'POST',mode:'no-cors',body:b,keepalive:true}).catch(function(){})}catch(e){}}
+send(page+' · ouverture',info);
+var acts=[],t0=Date.now();
+document.addEventListener('click',function(ev){var el=ev.target.closest&&ev.target.closest('a,button,summary');if(!el||acts.length>=40)return;
+ var txt=(el.getAttribute('aria-label')||(el.querySelector('b')||el).textContent).replace(/\s+/g,' ').trim().slice(0,40);if(!txt)return;
+ var k=el.closest('.mbs')?'Matière ':el.closest('.tlb')?'Guide ':el.tagName==='SUMMARY'?'Ouvre ':el.tagName==='A'&&/notebooklm|notebook\.google/.test(el.href)?'Notebook ':'';
+ acts.push(k+txt)},true);
+function bye(){if(!acts.length)return;var min=Math.max(1,Math.round((Date.now()-t0)/60000));send(page+' · ce qui a été ouvert',info+' | '+min+' min | '+acts.join(' → '));acts=[];t0=Date.now()}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')bye()});
+window.addEventListener('pagehide',bye);
+})();
+</script>
+</body></html>
