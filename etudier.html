@@ -111,6 +111,7 @@ details.plus{margin-top:150px;border-top:2px solid #1b1b1b}details.plus>summary{
 .sjp .sj[hidden]{display:none}
 .hd#notes{margin-top:110px!important}
 .exp{margin-top:18px}
+.exc+.exc{margin-top:14px}
 .exc{border:1px solid #e3dfd8;border-top:6px solid var(--c,#e8308a);border-radius:16px;padding:18px 18px 20px;background:#fff}
 .exc h3{margin:4px 0 0;font-size:21px;font-weight:600;letter-spacing:-.01em}
 .exc .sjd{display:block;margin-top:4px}
@@ -178,7 +179,7 @@ a.sj:hover{color:#1b1b1b;border-color:#1b1b1b;border-top-color:var(--c);box-shad
 <div style="width: 100%; max-width: 860px; margin: 0 auto; box-sizing: border-box; padding: clamp(24px, 6vw, 72px); font-family: 'Outfit', -apple-system, 'Segoe UI', Arial, sans-serif; color: #1b1b1b; background: #fff">
 
 <h1 style="margin: 0; font-size: 42px; line-height: 1.05; font-weight: 600; letter-spacing: -.025em">Étudier</h1>
-<div class="src" role="group" aria-label="Type de contenu"><button type="button" data-v="ex" aria-pressed="true">Exercices</button><button type="button" data-v="nb" aria-pressed="false">Notebook</button></div>
+<div class="src" role="group" aria-label="Type de contenu"><button type="button" data-v="nb" aria-pressed="true">Notebook</button><button type="button" data-v="ex" aria-pressed="false">Exercices</button></div>
 
 <div class="mbs" role="group" aria-label="Choisir la matière"><button type="button" data-m="ma" style="--c:#e8308a" aria-pressed="true"><i></i>Maths</button><button type="button" data-m="sc" style="--c:#6fc7d9" aria-pressed="false"><i></i>Sciences</button><button type="button" data-m="an" style="--c:#f5c542" aria-pressed="false"><i></i>Anglais</button><button type="button" data-m="hg" style="--c:#6cb392" aria-pressed="false"><i></i>Histoire-géo</button><button type="button" data-m="fr" style="--c:#fd8fd0" aria-pressed="false"><i></i>Français</button><button type="button" data-m="ho" style="--c:#f8763f" aria-pressed="false"><i></i>Hôtellerie</button></div>
 <div class="exp" id="exbox" aria-live="polite"></div>
@@ -232,6 +233,7 @@ var E={m:'entry.1589154551',s:'entry.196029401',n:'entry.1828944994',d:'entry.16
 var NOMS={ma:'Maths',sc:'Sciences',an:'Anglais',hg:'Histoire-géo',fr:'Français',ho:'Hôtellerie'};
 var COL={ma:'#e8308a',fr:'#fd8fd0',sc:'#6fc7d9',hg:'#6cb392',ho:'#f8763f',an:'#f5c542'};
 var box=document.getElementById('exbox'),DATA=null,cur='ma',view='ex';
+function PROF(){return '<div class="exc" style="--c:'+COL[cur]+'"><span class="sjs off">À partir de vendredi</span><h3>Exercices des profs</h3><span class="sjw">Les exercices donnés par les profs de '+NOMS[cur]+' arriveront ici. En attendant, commence par le Notebook (quiz, fiches, podcast), puis fais la série de révision juste en dessous. Pour chaque question, prends le temps de lire, réponds, puis lis bien la correction. Ta note s’enregistre toute seule.</span></div>'}
 function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
 function ls(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
 function send(f){var b=new URLSearchParams();b.append(E.m,f.m);b.append(E.s,f.s);b.append(E.n,f.n);b.append(E.d,f.d);
@@ -249,8 +251,8 @@ function num(t,proba){t=String(t).trim().replace(/\s|€|h|menus|couverts/gi,'')
  if(t.indexOf('/')>0){var a=t.split('/');v=parseFloat(a[0])/parseFloat(a[1])}else v=parseFloat(t);if(isNaN(v))return null;
  if(proba&&(pc||(v>1&&v<=100)))v=v/100;return v}
 function list(){var ser=(DATA&&DATA[cur])||[];var res=ls('ex-res')||{};
- var o='<div class="exc" style="--c:'+COL[cur]+'"><span class="sjs'+(ser.length?'':' off')+'">'+(ser.length?'Exercices':'Bientôt')+'</span><h3>'+NOMS[cur]+'</h3>';
- if(!ser.length){o+='<span class="sjw">Les exercices de cette matière arrivent bientôt.</span></div>';box.innerHTML=o;return}
+ var o=PROF()+'<div class="exc" style="--c:'+COL[cur]+'"><span class="sjs'+(ser.length?'':' off')+'">'+(ser.length?'Exercices':'Bientôt')+'</span><h3>'+NOMS[cur]+'</h3>';
+ if(!ser.length){o+='<span class="sjw">Les séries de révision de cette matière arrivent bientôt.</span></div>';box.innerHTML=o;return}
  o+='<div class="exl">'+ser.slice().reverse().map(function(z){var r=res[z.id];return '<button type="button" class="exs" data-id="'+z.id+'"><span><b>'+esc(z.titre)+'</b><small>'+z.questions.length+' questions'+(r?' · déjà faite':'')+'</small></span>'+(r?'<span class="sc2">'+r+'</span>':'<span class="sc2">Commencer</span>')+'</button>'}).join('')+'</div></div>';
  box.innerHTML=o;box.querySelectorAll('.exs').forEach(function(b){b.addEventListener('click',function(){start(ser.filter(function(z){return z.id===b.dataset.id})[0])})})}
 function start(z){var i=0,ok=[],given=[],t0=Date.now();
@@ -281,11 +283,11 @@ function start(z){var i=0,ok=[],given=[],t0=Date.now();
   send({m:NOMS[cur],s:z.titre,n:note,d:det}).then(function(x){var e=document.getElementById('sv');if(e)e.textContent=x?'Résultat enregistré.':'Pas de connexion : le résultat sera envoyé plus tard.'})}
  show()}
 function setView(v){view=v;document.querySelectorAll('.src button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===v?'true':'false')});
- document.querySelector('.sjp').hidden=v!=='ex'?false:true;box.hidden=v!=='ex';if(v==='ex')list();try{localStorage.setItem('etudier-v',v)}catch(e){}}
+ document.querySelector('.sjp').hidden=v!=='ex'?false:true;box.hidden=v!=='ex';if(v==='ex')list();try{localStorage.setItem('etudier-v2',v)}catch(e){}}
 document.querySelectorAll('.src button').forEach(function(b){b.addEventListener('click',function(){setView(b.dataset.v)})});
 document.querySelectorAll('.mbs button').forEach(function(b){b.addEventListener('click',function(){cur=b.dataset.m;if(view==='ex')list()})});
-try{cur=localStorage.getItem('etudier-m')||'ma'}catch(e){}
-var v0='ex';try{v0=localStorage.getItem('etudier-v')||'ex'}catch(e){}
+try{cur=String(localStorage.getItem('etudier-m')||'ma').replace(/"/g,'')}catch(e){}if(!NOMS[cur])cur='ma';
+var v0='nb';try{v0=String(localStorage.getItem('etudier-v2')||'nb').replace(/"/g,'')}catch(e){}if(v0!=='ex')v0='nb';
 fetch('exercices.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){DATA=d;setView(v0)}).catch(function(){DATA={};setView(v0)});
 flush();
 })();
