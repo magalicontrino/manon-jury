@@ -289,5 +289,609 @@
     }
    ]
   }
+ ],
+ "an": [
+  {
+   "id": "an-01",
+   "titre": "Série 1 · Bilan de départ",
+   "date": "2026-12-09",
+   "intro": "12 questions : lecture, vocabulaire de l'hôtel et du restaurant, grammaire.",
+   "questions": [
+    {
+     "uaa": "Lecture",
+     "q": "Un client écrit : « I'd like to book a double room for two nights, from Friday to Sunday. » Que veut-il ?",
+     "type": "choix",
+     "choix": [
+      "Annuler une chambre",
+      "Réserver une chambre pour deux personnes, deux nuits",
+      "Réserver une table pour deux"
+     ],
+     "rep": 1,
+     "corr": "« To book » = réserver. « A double room » = une chambre pour deux personnes. « Two nights » = deux nuits."
+    },
+    {
+     "uaa": "Lecture",
+     "q": "Sur la porte d'un restaurant : « Closed on Mondays. Open from 6 pm. » Que comprend-on ?",
+     "type": "choix",
+     "choix": [
+      "Fermé le lundi, ouvert à partir de 18 h",
+      "Ouvert le lundi jusqu'à 18 h",
+      "Fermé tous les jours à 18 h"
+     ],
+     "rep": 0,
+     "corr": "« Closed on Mondays » = fermé le lundi. « From 6 pm » = à partir de 18 h (pm = l'après-midi et le soir)."
+    },
+    {
+     "uaa": "Écoute",
+     "q": "Un client dit : « Excuse me, my soup is cold. » Qu'est-ce qui ne va pas ?",
+     "type": "choix",
+     "choix": [
+      "La soupe est trop salée",
+      "La soupe est froide",
+      "Il n'a pas reçu sa soupe"
+     ],
+     "rep": 1,
+     "corr": "« Cold » = froid. « Hot » = chaud. Pour répondre : « I'm so sorry, I'll bring you another one right away. »"
+    },
+    {
+     "uaa": "Vocabulaire",
+     "q": "Comment dit-on « l'addition » au restaurant, en anglais ?",
+     "type": "choix",
+     "choix": [
+      "The bill",
+      "The menu",
+      "The tip"
+     ],
+     "rep": 0,
+     "corr": "« The bill » (ou « the check » en américain) = l'addition. « The tip » = le pourboire. « The menu » = la carte."
+    },
+    {
+     "uaa": "Vocabulaire",
+     "q": "Que veut dire « check-in » à l'hôtel ?",
+     "type": "choix",
+     "choix": [
+      "Le départ du client",
+      "L'arrivée et l'enregistrement du client",
+      "Le paiement de la chambre"
+     ],
+     "rep": 1,
+     "corr": "Le check-in, c'est l'arrivée : on accueille le client et on lui donne sa clé. Le check-out, c'est le départ."
+    },
+    {
+     "uaa": "Vocabulaire",
+     "q": "Un client demande : « Is breakfast included? » Que veut-il savoir ?",
+     "type": "choix",
+     "choix": [
+      "Si le petit-déjeuner est compris dans le prix",
+      "À quelle heure est le petit-déjeuner",
+      "Où se trouve la salle du petit-déjeuner"
+     ],
+     "rep": 0,
+     "corr": "« Included » = compris, inclus. Réponse possible : « Yes, breakfast is included, from 7 to 10 am. »"
+    },
+    {
+     "uaa": "Vocabulaire",
+     "q": "Un client est allergique. Quelle phrase le dit ?",
+     "type": "choix",
+     "choix": [
+      "I'm allergic to nuts.",
+      "I'm hungry.",
+      "I'm vegetarian."
+     ],
+     "rep": 0,
+     "corr": "« I'm allergic to nuts » = je suis allergique aux fruits à coque. « Vegetarian » = végétarien. Les allergènes sont très importants en salle."
+    },
+    {
+     "uaa": "Grammaire",
+     "q": "Complète : « She ___ in a hotel every weekend. »",
+     "type": "choix",
+     "choix": [
+      "work",
+      "works",
+      "working"
+     ],
+     "rep": 1,
+     "corr": "Au présent simple, avec he, she, it, on ajoute un -s : she works."
+    },
+    {
+     "uaa": "Grammaire",
+     "q": "Complète : « Yesterday, we ___ a lot of customers. »",
+     "type": "choix",
+     "choix": [
+      "have",
+      "has",
+      "had"
+     ],
+     "rep": 2,
+     "corr": "« Yesterday » = hier, donc passé. Le passé de « have » est « had » (verbe irrégulier)."
+    },
+    {
+     "uaa": "Grammaire",
+     "q": "Complète : « Look! The chef ___ a cake right now. »",
+     "type": "choix",
+     "choix": [
+      "is making",
+      "makes",
+      "made"
+     ],
+     "rep": 0,
+     "corr": "« Right now » = en ce moment. On utilise le présent continu : be + verbe en -ing, « is making »."
+    },
+    {
+     "uaa": "Grammaire",
+     "q": "Comment demander poliment « Puis-je prendre votre commande ? »",
+     "type": "choix",
+     "choix": [
+      "Can I take your order?",
+      "I take your order.",
+      "Do you order?"
+     ],
+     "rep": 0,
+     "corr": "« Can I... ? » ou « May I... ? » = puis-je. « May I take your order, please? » est encore plus poli."
+    },
+    {
+     "uaa": "Écriture",
+     "q": "Pour écrire un message à un ami (150 mots à l'examen), quelle fin convient ?",
+     "type": "choix",
+     "choix": [
+      "Yours faithfully,",
+      "Best wishes, write back soon!",
+      "Dear Sir or Madam,"
+     ],
+     "rep": 1,
+     "corr": "Pour un ami : « Best wishes », « Take care », « Write back soon ». « Yours faithfully » et « Dear Sir or Madam » sont pour une lettre officielle."
+    }
+   ]
+  }
+ ],
+ "hg": [
+  {
+   "id": "hg-01",
+   "titre": "Série 1 · Bilan de départ",
+   "date": "2026-12-09",
+   "intro": "12 questions : histoire, géographie et critique de documents.",
+   "questions": [
+    {
+     "uaa": "Histoire · critique",
+     "q": "Pour vérifier si un document est pertinent, quels sont les trois critères à comparer avec la problématique ?",
+     "type": "choix",
+     "choix": [
+      "Le thème, le lieu et la date",
+      "L'auteur, le titre et la longueur",
+      "La couleur, l'image et la source"
+     ],
+     "rep": 0,
+     "corr": "La pertinence se vérifie avec thème, lieu et date. Si les trois correspondent à la problématique, le document est pertinent. Il faut toujours justifier."
+    },
+    {
+     "uaa": "Histoire · critique",
+     "q": "Laquelle est une bonne raison de se fier à un document ?",
+     "type": "choix",
+     "choix": [
+      "L'auteur est un historien spécialiste du sujet",
+      "C'est une caricature qui exagère",
+      "L'auteur veut convaincre ses lecteurs de voter pour lui"
+     ],
+     "rep": 0,
+     "corr": "Un historien spécialiste est compétent : raison de se fier. Une caricature exagère et un auteur qui veut persuader n'est pas objectif : raisons de se méfier."
+    },
+    {
+     "uaa": "Histoire · totalitarismes",
+     "q": "En quelle année Adolf Hitler arrive-t-il au pouvoir en Allemagne ?",
+     "type": "choix",
+     "choix": [
+      "1918",
+      "1933",
+      "1945"
+     ],
+     "rep": 1,
+     "corr": "Hitler devient chancelier en janvier 1933. 1918 = fin de la Première Guerre mondiale. 1945 = fin de la Seconde."
+    },
+    {
+     "uaa": "Histoire · totalitarismes",
+     "q": "Comment appelle-t-on l'extermination volontaire et organisée d'un peuple ?",
+     "type": "choix",
+     "choix": [
+      "Un génocide",
+      "Une révolution",
+      "Une colonisation"
+     ],
+     "rep": 0,
+     "corr": "Un génocide est la destruction volontaire d'un groupe à cause de son origine ou de sa religion, comme la Shoah ou le génocide des Tutsi au Rwanda (1994)."
+    },
+    {
+     "uaa": "Histoire · totalitarismes",
+     "q": "Comment s'appelle le fait de nier l'extermination des Juifs pendant la Seconde Guerre mondiale ?",
+     "type": "choix",
+     "choix": [
+      "Le négationnisme",
+      "Le nationalisme",
+      "Le fédéralisme"
+     ],
+     "rep": 0,
+     "corr": "Le négationnisme nie une réalité historique prouvée. En Belgique, c'est puni par la loi."
+    },
+    {
+     "uaa": "Histoire · égalité",
+     "q": "En quelle année les femmes belges ont-elles pu voter pour la première fois aux élections législatives ?",
+     "type": "choix",
+     "choix": [
+      "1893",
+      "1919",
+      "1948"
+     ],
+     "rep": 2,
+     "corr": "Le suffrage universel masculin pur arrive en 1919 ; les femmes votent aux élections législatives à partir de 1948 (1949 pour le premier scrutin)."
+    },
+    {
+     "uaa": "Histoire · Belgique",
+     "q": "Depuis 1993, la Belgique est :",
+     "type": "choix",
+     "choix": [
+      "Un État unitaire",
+      "Un État fédéral",
+      "Une république"
+     ],
+     "rep": 1,
+     "corr": "Depuis 1993, la Belgique est un État fédéral avec des Régions (wallonne, flamande, bruxelloise) et des Communautés. C'est une monarchie, pas une république."
+    },
+    {
+     "uaa": "Histoire · Europe",
+     "q": "Le traité de Rome de 1957 crée :",
+     "type": "choix",
+     "choix": [
+      "La Communauté économique européenne",
+      "L'euro",
+      "L'OTAN"
+     ],
+     "rep": 0,
+     "corr": "Le traité de Rome (1957) crée la CEE, l'ancêtre de l'Union européenne. L'euro arrive en 2002 dans les portefeuilles."
+    },
+    {
+     "uaa": "Géographie · déforestation",
+     "q": "Dans quelle zone pousse le cacao ?",
+     "type": "choix",
+     "choix": [
+      "La zone intertropicale, près de l'équateur",
+      "La zone tempérée, comme en Belgique",
+      "Les régions polaires"
+     ],
+     "rep": 0,
+     "corr": "Le cacao pousse en zone intertropicale. 60 % du cacao mondial vient de Côte d'Ivoire et du Ghana, en Afrique de l'Ouest."
+    },
+    {
+     "uaa": "Géographie · climat",
+     "q": "Quel climat faut-il pour cultiver le cacao ?",
+     "type": "choix",
+     "choix": [
+      "Chaud et humide toute l'année",
+      "Froid et sec",
+      "Chaud l'été, froid l'hiver"
+     ],
+     "rep": 0,
+     "corr": "Le cacaoyer a besoin d'un climat équatorial : chaud toute l'année (25 à 27 degrés environ) et beaucoup de pluie."
+    },
+    {
+     "uaa": "Géographie · mondialisation",
+     "q": "Pourquoi le chocolat mangé en Europe abîme-t-il les forêts tropicales ?",
+     "type": "choix",
+     "choix": [
+      "Parce qu'on coupe la forêt pour planter des cacaoyers",
+      "Parce que le chocolat pollue l'air",
+      "Parce que les forêts sont trop chaudes"
+     ],
+     "rep": 0,
+     "corr": "La forte demande européenne pousse les producteurs à défricher la forêt pour planter plus de cacaoyers. C'est un lien entre consommation ici et déforestation là-bas."
+    },
+    {
+     "uaa": "Géographie · cartes",
+     "q": "Quel élément n'est PAS obligatoire sur une carte ?",
+     "type": "choix",
+     "choix": [
+      "Le titre",
+      "La légende",
+      "Une photo"
+     ],
+     "rep": 2,
+     "corr": "Une carte doit avoir un titre, une légende, une orientation (le nord) et une échelle. Une photo n'est pas nécessaire."
+    }
+   ]
+  }
+ ],
+ "fr": [
+  {
+   "id": "fr-01",
+   "titre": "Série 1 · Bilan de départ",
+   "date": "2026-12-09",
+   "intro": "12 questions : argumentation, orthographe et compter les mots, comme à l'examen.",
+   "questions": [
+    {
+     "uaa": "Argumentation",
+     "q": "Qu'est-ce qu'un courrier de lecteur ?",
+     "type": "choix",
+     "choix": [
+      "Un texte argumenté envoyé à un média pour réagir à un sujet",
+      "Une lettre à un ami",
+      "Un résumé d'un livre"
+     ],
+     "rep": 0,
+     "corr": "Un courrier de lecteur défend une thèse, avec introduction, développement et conclusion. Il est destiné à être publié dans un média."
+    },
+    {
+     "uaa": "Argumentation",
+     "q": "Combien d'arguments personnels faut-il développer à l'examen ?",
+     "type": "choix",
+     "choix": [
+      "Un seul",
+      "Trois",
+      "Six"
+     ],
+     "rep": 1,
+     "corr": "Il faut trois arguments personnels, pertinents et différents. Chacun vaut 10 points s'il est bien développé."
+    },
+    {
+     "uaa": "Argumentation",
+     "q": "Combien de mots doit faire le texte de l'examen écrit, au minimum ?",
+     "type": "nombre",
+     "rep": 450,
+     "unite": "mots",
+     "corr": "On demande 500 mots, entre 450 et 550. Il faut écrire le nombre exact de mots sur la copie."
+    },
+    {
+     "uaa": "Argumentation",
+     "q": "Qu'est-ce que la thèse ?",
+     "type": "choix",
+     "choix": [
+      "L'avis que je défends",
+      "Un exemple",
+      "La conclusion du document"
+     ],
+     "rep": 0,
+     "corr": "La thèse est mon opinion, ma réponse à la question. Elle peut être positive, négative ou nuancée."
+    },
+    {
+     "uaa": "Argumentation",
+     "q": "Comment utiliser un document du dossier dans mon texte ?",
+     "type": "choix",
+     "choix": [
+      "Je recopie une phrase entière",
+      "Je reformule avec mes mots et je cite la source",
+      "Je ne le mentionne pas"
+     ],
+     "rep": 1,
+     "corr": "Il faut reformuler et faire référence au document (titre, auteur, site). Le copier-coller donne 0 à plusieurs critères."
+    },
+    {
+     "uaa": "Compter les mots",
+     "q": "Combien de mots compte cette phrase : « Le chef prépare l'entrée. »",
+     "type": "nombre",
+     "rep": 5,
+     "unite": "mots",
+     "corr": "Le (1) chef (2) prépare (3) l' (4) entrée (5). Le « l' » compte comme un mot."
+    },
+    {
+     "uaa": "Compter les mots",
+     "q": "Combien de mots : « En 2027, ma grand-mère s'inscrit au cours. »",
+     "type": "nombre",
+     "rep": 8,
+     "unite": "mots",
+     "corr": "En (1) 2027 (2) ma (3) grand-mère (4) s' (5) inscrit (6) au (7) cours (8). Les nombres et les noms composés comptent pour un seul mot, et s' compte pour un mot."
+    },
+    {
+     "uaa": "Orthographe",
+     "q": "Quelle phrase est correcte ?",
+     "type": "choix",
+     "choix": [
+      "Les clients sont arrivés.",
+      "Les clients sont arrivé.",
+      "Les clients sont arriver."
+     ],
+     "rep": 0,
+     "corr": "Avec l'auxiliaire être, le participe passé s'accorde avec le sujet : les clients (masculin pluriel) sont arrivés."
+    },
+    {
+     "uaa": "Orthographe",
+     "q": "Quelle phrase est correcte ?",
+     "type": "choix",
+     "choix": [
+      "Il a mangé.",
+      "Il a manger.",
+      "Il à mangé."
+     ],
+     "rep": 0,
+     "corr": "Après « a » (avoir), on écrit le participe passé « mangé ». Astuce : remplace par « vendu » ; « il a vendu » marche, donc -é. « à » avec accent est une préposition."
+    },
+    {
+     "uaa": "Connecteurs",
+     "q": "Quel mot sert à ajouter un argument ?",
+     "type": "choix",
+     "choix": [
+      "De plus",
+      "Pourtant",
+      "Donc"
+     ],
+     "rep": 0,
+     "corr": "« De plus », « en outre », « par ailleurs » ajoutent. « Pourtant », « cependant » opposent. « Donc », « ainsi » concluent."
+    },
+    {
+     "uaa": "Connecteurs",
+     "q": "Quel mot sert à opposer deux idées ?",
+     "type": "choix",
+     "choix": [
+      "Ensuite",
+      "Cependant",
+      "Enfin"
+     ],
+     "rep": 1,
+     "corr": "« Cependant », « mais », « toutefois », « néanmoins » marquent une opposition."
+    },
+    {
+     "uaa": "Examen",
+     "q": "Que se passe-t-il si je ne vais pas à l'oral de français ?",
+     "type": "choix",
+     "choix": [
+      "Je garde la note de l'écrit",
+      "J'ai 0 pour tout l'examen de français",
+      "Rien"
+     ],
+     "rep": 1,
+     "corr": "Il faut obligatoirement aller à l'oral, même pour avoir une note de présence. Sinon, la note est 0 pour tout l'examen."
+    }
+   ]
+  }
+ ],
+ "ho": [
+  {
+   "id": "ho-01",
+   "titre": "Série 1 · Bilan de départ",
+   "date": "2026-12-09",
+   "intro": "12 questions sur la théorie : salle, vin, réception et cuisine.",
+   "questions": [
+    {
+     "uaa": "Salle · brigade",
+     "q": "Qui dirige le service en salle et accueille les clients ?",
+     "type": "choix",
+     "choix": [
+      "Le maître d'hôtel",
+      "Le commis de rang",
+      "Le plongeur"
+     ],
+     "rep": 0,
+     "corr": "Brigade de salle : directeur de restaurant, maître d'hôtel, chef de rang, commis de rang. Le maître d'hôtel accueille, place les clients et organise le service."
+    },
+    {
+     "uaa": "Salle · services",
+     "q": "Dans quel service le serveur présente le plat et sert le client lui-même avec une pince (cuillère et fourchette) ?",
+     "type": "choix",
+     "choix": [
+      "Le service à l'anglaise",
+      "Le service à l'assiette",
+      "Le service à la française"
+     ],
+     "rep": 0,
+     "corr": "À l'anglaise, le serveur sert le client depuis le plat. À la française, le client se sert lui-même dans le plat présenté. À l'assiette, l'assiette arrive dressée de la cuisine."
+    },
+    {
+     "uaa": "Salle · services",
+     "q": "Quel est le principal avantage du service à l'assiette ?",
+     "type": "choix",
+     "choix": [
+      "Il est rapide et la présentation est la même pour tous",
+      "Il demande beaucoup de personnel",
+      "Le client choisit sa quantité"
+     ],
+     "rep": 0,
+     "corr": "Le service à l'assiette est rapide, demande peu de personnel et garantit la même présentation. Inconvénient : moins personnalisé."
+    },
+    {
+     "uaa": "Salle · préséance",
+     "q": "À table, qui est servi en premier ?",
+     "type": "choix",
+     "choix": [
+      "La dame invitée d'honneur",
+      "L'hôte qui invite",
+      "Le plus jeune"
+     ],
+     "rep": 0,
+     "corr": "Préséance : on sert d'abord l'invitée d'honneur, puis les autres dames, puis les messieurs, et l'hôte (celui qui invite) en dernier."
+    },
+    {
+     "uaa": "Salle · allergènes",
+     "q": "Combien d'allergènes doivent obligatoirement être signalés au client en Europe ?",
+     "type": "choix",
+     "choix": [
+      "14",
+      "5",
+      "30"
+     ],
+     "rep": 0,
+     "corr": "Il y a 14 allergènes à déclarer : gluten, crustacés, œufs, poissons, arachides, soja, lait, fruits à coque, céleri, moutarde, sésame, sulfites, lupin, mollusques."
+    },
+    {
+     "uaa": "Salle · vin",
+     "q": "De quelle région viticole française vient le Saint-Émilion ?",
+     "type": "choix",
+     "choix": [
+      "Bordeaux",
+      "Bourgogne",
+      "Alsace"
+     ],
+     "rep": 0,
+     "corr": "Saint-Émilion est un vin rouge de Bordeaux. La Bourgogne est connue pour le Chablis ; l'Alsace pour le Riesling et le Gewurztraminer."
+    },
+    {
+     "uaa": "Salle · vin",
+     "q": "À quelle température sert-on en général un vin blanc sec ?",
+     "type": "choix",
+     "choix": [
+      "8 à 10 °C",
+      "16 à 18 °C",
+      "22 à 25 °C"
+     ],
+     "rep": 0,
+     "corr": "Vin blanc sec : 8 à 10 °C. Vin rouge : 14 à 18 °C selon le vin. Champagne : 6 à 8 °C."
+    },
+    {
+     "uaa": "Salle · bons",
+     "q": "À quoi sert le bon de commande en salle ?",
+     "type": "choix",
+     "choix": [
+      "À transmettre la commande du client à la cuisine ou au bar",
+      "À payer le fournisseur",
+      "À réserver une table"
+     ],
+     "rep": 0,
+     "corr": "Le bon de commande indique la table, le nombre de couverts, les plats, l'heure et le serveur. Il part en cuisine, au bar ou à la caisse."
+    },
+    {
+     "uaa": "Réception",
+     "q": "Que veut dire « no-show » à l'hôtel ?",
+     "type": "choix",
+     "choix": [
+      "Un client qui a réservé et ne vient pas",
+      "Une chambre en travaux",
+      "Un client qui part plus tôt"
+     ],
+     "rep": 0,
+     "corr": "Un no-show est un client qui ne se présente pas et n'a pas annulé. Souvent, la première nuit lui est facturée."
+    },
+    {
+     "uaa": "Réception",
+     "q": "Quelle qualité est la plus importante pour un réceptionniste ?",
+     "type": "choix",
+     "choix": [
+      "Le sens de l'accueil et la politesse",
+      "La rapidité en cuisine",
+      "La force physique"
+     ],
+     "rep": 0,
+     "corr": "Un bon réceptionniste est accueillant, souriant, poli, discret, organisé, parle des langues et garde son calme face à une plainte."
+    },
+    {
+     "uaa": "Cuisine · termes",
+     "q": "Que veut dire « cuire à la nappe » ?",
+     "type": "choix",
+     "choix": [
+      "Cuire une crème jusqu'à ce qu'elle nappe la cuillère, sans bouillir",
+      "Cuire sur une nappe",
+      "Cuire au four très chaud"
+     ],
+     "rep": 0,
+     "corr": "On cuit doucement (vers 83-85 °C) jusqu'à ce que la crème nappe la spatule : si on passe le doigt, la trace reste nette. Exemple : crème anglaise, base de glace vanille."
+    },
+    {
+     "uaa": "Cuisine · termes",
+     "q": "Qu'est-ce qu'une brunoise ?",
+     "type": "choix",
+     "choix": [
+      "Des légumes taillés en très petits dés",
+      "Des légumes en longs bâtonnets fins",
+      "Une sauce brune"
+     ],
+     "rep": 0,
+     "corr": "Brunoise = petits dés de 1 à 2 mm. Julienne = fins bâtonnets. Macédoine = dés de 4 à 5 mm. Mirepoix = gros dés pour les fonds."
+    }
+   ]
+  }
  ]
 }
