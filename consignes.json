@@ -1,16 +1,18 @@
 {
-"_note": "Consignes de chaque examen, tirées des documents officiels du jury. Lues par index.html (détail d'un examen) et etudier.html (haut de chaque matière). Clés = id des examens de examdata.",
-"commun": [
+ "_note": "Consignes de chaque examen, tirées des documents officiels du jury. Lues par index.html (détail d'un examen) et etudier.html (haut de chaque matière). Clés = id des examens de examdata.",
+ "commun": [
   "Arriver 30 minutes avant l'heure, avec sa carte d'identité et sa convocation (par prudence).",
   "Tout le matériel dans une pochette ou une trousse en plastique transparent.",
   "Téléphone et montre connectée éteints et rangés dans le sac, jamais sur soi ni visibles.",
   "Le jury ne prête rien. Échanger du matériel avec quelqu'un est sanctionné. Personne ne peut apporter un objet oublié pendant l'examen."
-],
-"ex": {
-"ma": {
-  "src": "Consignes officielles de février à juillet 2027",
-  "g": [
-    ["Pour avoir tous les points", [
+ ],
+ "ex": {
+  "ma": {
+   "src": "Consignes officielles de février à juillet 2027",
+   "g": [
+    [
+     "Pour avoir tous les points",
+     [
       "Donner les résultats au centième près, avec 2 chiffres après la virgule (par exemple 12,35).",
       "Toujours justifier. Écrire la formule ou une phrase qui explique, puis le calcul complet. Sans justification, la réponse n'est pas corrigée.",
       "Même avec la calculatrice, écrire le calcul. Par exemple, une moyenne sans le calcul écrit ne compte pas.",
@@ -18,54 +20,78 @@
       "Ce qui est écrit au verso ou sur le brouillon n'est pas corrigé. Les brouillons sont repris à la fin.",
       "Les figures ne sont pas à l'échelle : ne pas mesurer sur le dessin.",
       "Ne pas dégrafer les feuilles."
-    ]],
-    ["Apporter", [
+     ]
+    ],
+    [
+     "Apporter",
+     [
       "Bics, effaçables de préférence (vivement conseillé).",
       "Calculatrice non graphique et non programmable, par exemple TI-30XB, Casio fx-92B ou fx-220.",
       "Latte, équerre, rapporteur, compas, crayon (seulement pour les constructions)."
-    ]],
-    ["Interdit", [
+     ]
+    ],
+    [
+     "Interdit",
+     [
       "Réponses au crayon, sauf les constructions.",
       "Couleurs, fluo, Tipp-Ex.",
       "Calculatrice graphique ou programmable, dictionnaire, correcteur orthographique, brouillons et notes personnels."
-    ]],
-    ["Déroulement", [
+     ]
+    ],
+    [
+     "Déroulement",
+     [
       "Écrit de 3 heures au maximum.",
       "Une question par chapitre : graphique d'une fonction, croissance, statistique, probabilités. Dans l'exemple, 9 questions sur 80 points, ramenés sur 20.",
       "Réussi à partir de 50 %."
-    ]]
-  ]
-},
-"hg": {
-  "src": "Consignes officielles de février à juillet 2027",
-  "g": [
-    ["Pour avoir tous les points", [
+     ]
+    ]
+   ]
+  },
+  "hg": {
+   "src": "Consignes officielles de février à juillet 2027",
+   "g": [
+    [
+     "Pour avoir tous les points",
+     [
       "Pertinence d'un document : toujours vérifier le thème, le lieu et la date, puis justifier. Le titre d'un livre n'est pas un thème. Ne pas confondre la date du document et la date des faits.",
       "Fiabilité : donner des raisons de se fier ou de se méfier, en prenant les informations dans les documents (l'auteur a-t-il vécu les faits ? est-il historien ? est-ce une caricature ?).",
       "Synthèse : un titre (thème, lieu, époque), une introduction, un paragraphe par idée avec un alinéa, une conclusion qui répond à la question posée. Ne jamais recopier des passages des documents.",
       "Tableau, schéma, ligne du temps : un titre complet, une légende si on utilise des couleurs ou des symboles, des mots-clés, un tracé propre sans ratures. La ligne du temps a une échelle.",
       "Carte : les règles de la cartographie rapportent des points (4 points dans l'exemple). Couleurs en dégradé, légende, titre."
-    ]],
-    ["Apporter", [
+     ]
+    ],
+    [
+     "Apporter",
+     [
       "Crayons de couleur, assez pour faire des dégradés sur une carte.",
       "Crayon gris, latte de 30 cm, équerre ou rapporteur.",
       "Calculatrice non graphique et non programmable."
-    ]],
-    ["Interdit", [
+     ]
+    ],
+    [
+     "Interdit",
+     [
       "Atlas d'histoire et atlas de géographie, dictionnaire, correcteur orthographique.",
       "Tipp-Ex, brouillons et notes personnels, calculatrice graphique ou programmable."
-    ]],
-    ["Déroulement", [
+     ]
+    ],
+    [
+     "Déroulement",
+     [
       "Écrit de 3 heures pour l'histoire et la géographie ensemble.",
       "Au début, on reçoit les documents et les deux questionnaires. C'est à Manon de partager son temps entre les deux.",
       "Dans l'exemple : histoire sur 58 points, géographie sur 50 points."
-    ]]
-  ]
-},
-"fe": {
-  "src": "Consignes officielles de février à juillet 2027",
-  "g": [
-    ["Pour avoir tous les points", [
+     ]
+    ]
+   ]
+  },
+  "fe": {
+   "src": "Consignes officielles de février à juillet 2027",
+   "g": [
+    [
+     "Pour avoir tous les points",
+     [
       "Compter le nombre exact de mots et l'écrire dans la case prévue. C'est obligatoire : une case vide ou un nombre faux fait perdre des points.",
       "Au brouillon, estimer : compter les mots de 2 lignes, diviser par 2, multiplier par le nombre de lignes. Sur la copie, compter ligne par ligne et additionner avec la calculatrice.",
       "Tous les mots comptent, même l', d', s'. Un mot composé, un nombre ou une année compte pour un seul mot.",
@@ -73,167 +99,314 @@
       "Pas de crayon sur la copie. Écriture lisible, copie soignée. L'orthographe, la ponctuation et la grammaire sont toujours notées.",
       "Synthèse : aucun avis personnel, citer qui dit quoi, relier les idées des textes (pas une suite de résumés).",
       "Argumentation : écrire avec « je », reformuler fidèlement l'opinion à laquelle on répond, des arguments et des contre-arguments, des connecteurs, des paragraphes. Pour une lettre, les bonnes formules de politesse."
-    ]],
-    ["Apporter", [
+     ]
+    ],
+    [
+     "Apporter",
+     [
       "Dictionnaire de français, Bescherelle de conjugaison, grammaire, dictionnaire des synonymes, correcteur orthographique, tous en papier.",
       "Calculatrice non graphique et non programmable, pour compter les mots."
-    ]],
-    ["Interdit", [
+     ]
+    ],
+    [
+     "Interdit",
+     [
       "Dictionnaire de traduction, versions numériques, brouillons, notes, résumés, Tipp-Ex."
-    ]],
-    ["Déroulement", [
+     ]
+    ],
+    [
+     "Déroulement",
+     [
       "Écrit de 3 heures sur 50 points, la moitié de la note de français.",
       "On lit d'abord un dossier de textes sur un thème.",
       "Une seule tâche, sans choix : soit une synthèse, soit une argumentation (un avis qui répond à une opinion, ou une lettre de réclamation ou de demande). Il faut s'entraîner aux deux.",
       "La grille de correction est donnée avec la consigne.",
       "Il faut au moins 25 sur 50 pour être convoquée à l'oral. Absente à l'écrit, c'est 0 pour tout le français."
-    ]]
-  ]
-},
-"fo": {
-  "src": "Consignes officielles de février à juillet 2027",
-  "g": [
-    ["Pour avoir tous les points", [
+     ]
+    ]
+   ]
+  },
+  "fo": {
+   "src": "Consignes officielles de février à juillet 2027",
+   "g": [
+    [
+     "Pour avoir tous les points",
+     [
       "Présenter le roman en 3 à 5 minutes, avec ses propres mots : auteur, date, histoire, personnages, cadre, thèmes, message. Le résumé ne doit pas être l'essentiel.",
       "Donner son avis avec 3 arguments différents. L'un d'eux est illustré par un extrait de 10 à 25 lignes, lu à voix haute avec expression.",
       "« C'est court » ou « c'est facile à lire » ne sont jamais acceptés comme arguments.",
       "Expliquer pourquoi cette liste et pas les 3 autres, pourquoi ces 3 romans et pas le 4e, et ce que les romans de la liste ont en commun.",
       "Pendant le débat, écouter, répondre aux arguments, défendre son avis sans couper la parole.",
       "Parler de façon naturelle : un texte appris par cœur se remarque et fait perdre des points."
-    ]],
-    ["Apporter", [
+     ]
+    ],
+    [
+     "Apporter",
+     [
       "Les 3 romans choisis, en papier et en version complète. Obligatoire."
-    ]],
-    ["Interdit", [
+     ]
+    ],
+    [
+     "Interdit",
+     [
       "Version numérique ou abrégée des romans, notes, résumés, analyses."
-    ]],
-    ["Déroulement", [
+     ]
+    ],
+    [
+     "Déroulement",
+     [
       "Environ 30 à 35 minutes, sur 50 points, la moitié de la note de français.",
       "L'examinateur choisit un seul des 3 romans. Tout l'oral porte sur celui-là.",
       "Absente ou en retard à l'oral, c'est 0 pour tout le français, même si l'écrit est réussi.",
       "Venir à l'heure, même sans être prête, garde la note de l'écrit (cote de présence)."
-    ]]
-  ]
-},
-"sc": {
-  "src": "Consignes officielles d'août 2026 à janvier 2027 (celles de février à juillet ne sont pas encore publiées)",
-  "g": [
-    ["Pour avoir tous les points", [
+     ]
+    ]
+   ]
+  },
+  "sc": {
+   "src": "Consignes officielles d'août 2026 à janvier 2027 (celles de février à juillet ne sont pas encore publiées)",
+   "g": [
+    [
+     "Pour avoir tous les points",
+     [
       "Chaque réponse avec un nombre doit montrer 5 choses : ce qu'on cherche, la formule, le calcul, le résultat et l'unité. Sans ça, 0 point.",
       "Les mots de biologie et de chimie doivent être bien écrits (organites, éléments, noms des composés), sinon pas de points.",
       "« Citer » : un mot, sans explication. « Justifier » : une phrase, une formule ou un calcul. Affirmer n'est pas justifier.",
       "Lire tout l'exercice avant de répondre à la première question : les questions sont liées.",
       "QCM : noircir la puce au bic effaçable ou au crayon HB, pour pouvoir gommer.",
       "Écrire dans les cadres. Ne rien écrire sur le tableau périodique ni sur la feuille de consignes."
-    ]],
-    ["Apporter", [
+     ]
+    ],
+    [
+     "Apporter",
+     [
       "Bic effaçable conseillé, crayon HB, crayons de 3 couleurs différentes.",
       "Latte, équerre, rapporteur.",
       "Calculatrice non graphique et non programmable."
-    ]],
-    ["Interdit", [
+     ]
+    ],
+    [
+     "Interdit",
+     [
       "Son propre tableau périodique : le jury donne le sien.",
       "Encre turquoise, fluo, Tipp-Ex, brouillons et notes, correcteur orthographique, calculatrice graphique ou programmable."
-    ]],
-    ["Déroulement", [
+     ]
+    ],
+    [
+     "Déroulement",
+     [
       "Écrit de 3 heures en 3 parties. Biologie 1 h 20 (45 points), chimie 40 minutes (20 points), physique 1 heure (40 points). C'est à Manon de surveiller l'heure.",
       "Le jury donne le tableau périodique (au dos, les potentiels de réduction, Kps et pKa), les constantes de physique et une feuille avec les consignes. Les rendre sans rien écrire dessus.",
       "Il faut répondre aux 3 parties. La note est la moyenne des trois, réussie à partir de 50 %."
-    ]]
-  ]
-},
-"ht": {
-  "src": "Consignes officielles d'août 2026 à janvier 2027 (celles de février à juillet ne sont pas encore publiées)",
-  "g": [
-    ["Pour avoir tous les points", [
+     ]
+    ]
+   ]
+  },
+  "ht": {
+   "src": "Consignes officielles d'août 2026 à janvier 2027 (celles de février à juillet ne sont pas encore publiées)",
+   "g": [
+    [
+     "Pour avoir tous les points",
+     [
       "Cuisine : expliquer chaque recette étape par étape, avec les bons termes techniques. Exemple du jury pour la glace vanille : chauffer le lait avec la vanille, faire un ruban, verser le lait sur le ruban, cuire à la nappe, refroidir en foulant et en ajoutant la crème, passer en sorbetière.",
       "Salle : les services avec leurs avantages et inconvénients, la carte des régions viticoles françaises, le service du vin (présentation, étiquette, débouchage), les bons de commande, les annonces en cuisine, la préséance, la brigade et le rôle de chacun, l'accueil et la prise de commande, les allergènes, des cas pratiques.",
       "Réception : le rôle de la réception, les types d'hébergement et les formules, le vocabulaire, les demandes et les plaintes, les documents et les réservations, les qualités d'un réceptionniste."
-    ]],
-    ["Apporter", [
+     ]
+    ],
+    [
+     "Apporter",
+     [
       "Crayons de couleur, crayon gris, gomme, latte.",
       "Calculatrice non programmable."
-    ]],
-    ["Interdit", [
+     ]
+    ],
+    [
+     "Interdit",
+     [
       "Dictionnaire, correcteur orthographique, Tipp-Ex, brouillons, calculatrice programmable."
-    ]],
-    ["Déroulement", [
+     ]
+    ],
+    [
+     "Déroulement",
+     [
       "Écrit sur la salle, la cuisine et la réception.",
       "Il faut au moins 50 % pour avoir le droit de passer la pratique.",
       "La rencontre obligatoire du 17 février doit avoir été faite."
-    ]]
-  ]
-},
-"an": {
-  "src": "Consignes officielles d'août 2026 à janvier 2027 (celles de février à juillet ne sont pas encore publiées)",
-  "g": [
-    ["Pour avoir tous les points", [
+     ]
+    ]
+   ]
+  },
+  "an": {
+   "src": "Consignes officielles d'août 2026 à janvier 2027 (celles de février à juillet ne sont pas encore publiées)",
+   "g": [
+    [
+     "Pour avoir tous les points",
+     [
       "Être à l'accueil au plus tard 15 minutes avant le début. L'examen commence par l'écoute : en retard, on n'entre pas pendant l'écoute.",
       "Écoute et lecture : les réponses s'écrivent en français.",
       "Écriture : au moins 150 mots en anglais. Choisir un des 2 sujets et cocher la case.",
       "Respecter tout ce que la consigne demande : le contenu, la longueur, le type de texte (lettre, mail, message). Faire des paragraphes, soigner la ponctuation.",
       "Le crayon sert seulement au brouillon."
-    ]],
-    ["Apporter", [
+     ]
+    ],
+    [
+     "Apporter",
+     [
       "Dictionnaire bilingue anglais-français en papier, sans rien d'écrit dedans ni de feuille glissée dedans.",
       "Bics (effaçables autorisés)."
-    ]],
-    ["Interdit", [
+     ]
+    ],
+    [
+     "Interdit",
+     [
       "Listes de vocabulaire, résumés de grammaire, livres de grammaire, guides de conversation, brouillons personnels."
-    ]],
-    ["Déroulement", [
+     ]
+    ],
+    [
+     "Déroulement",
+     [
       "Écrit de 3 heures au maximum, 60 % de la note : écoute 20 %, lecture 20 %, écriture 20 %.",
       "Chaque document audio passe 3 fois : une fois en entier, une fois avec des pauses pour prendre des notes, une fois en entier.",
       "Ne pas aller à l'oral ensuite annule tout l'examen d'anglais."
-    ]]
-  ]
-},
-"ao": {
-  "src": "Consignes officielles d'août 2026 à janvier 2027 (celles de février à juillet ne sont pas encore publiées)",
-  "g": [
-    ["Pour avoir tous les points", [
+     ]
+    ]
+   ]
+  },
+  "ao": {
+   "src": "Consignes officielles d'août 2026 à janvier 2027 (celles de février à juillet ne sont pas encore publiées)",
+   "g": [
+    [
+     "Pour avoir tous les points",
+     [
       "Parler anglais dès l'entrée dans le local.",
       "Partie 1 : au moins 10 phrases complètes, bien construites et en lien avec le début de phrase tiré au sort.",
       "Partie 2 : répondre à tous les points de la fiche du jeu de rôle, en écoutant ce que dit l'examinateur.",
       "Parler clairement, avec les temps de grammaire vus au cours."
-    ]],
-    ["Apporter", [
+     ]
+    ],
+    [
+     "Apporter",
+     [
       "De quoi écrire pour les 10 minutes de préparation. Les notes de préparation peuvent être gardées pendant l'oral."
-    ]],
-    ["Interdit", [
+     ]
+    ],
+    [
+     "Interdit",
+     [
       "Le dictionnaire, pendant tout l'oral."
-    ]],
-    ["Déroulement", [
+     ]
+    ],
+    [
+     "Déroulement",
+     [
       "Environ 20 minutes, 40 % de la note : parler seule 10 %, jeu de rôle 30 %.",
       "On tire au sort un début de phrase et une fiche de jeu de rôle, puis 10 minutes de préparation.",
       "Le jeu de rôle peut porter sur la vie courante ou sur le métier (hôtel, restaurant).",
       "À Bruxelles, sauf avis contraire. Absente à l'oral, tout l'examen d'anglais est annulé."
-    ]]
-  ]
-},
-"hp": {
-  "src": "Consignes officielles d'août 2026 à janvier 2027 (celles de février à juillet ne sont pas encore publiées)",
-  "g": [
-    ["Pour avoir tous les points", [
+     ]
+    ]
+   ]
+  },
+  "hp": {
+   "src": "Consignes officielles d'août 2026 à janvier 2027 (celles de février à juillet ne sont pas encore publiées)",
+   "g": [
+    [
+     "Pour avoir tous les points",
+     [
       "Être prête et en tenue à 9 h 00 précises. En retard ou sans tenue, on est exclue de toutes les épreuves pratiques.",
       "Venir les deux jours avec les deux tenues : les groupes peuvent changer le premier jour.",
       "Salle : nappage et dressage avec 3 verres (vin blanc, rouge, eau), table de service, accueil des clients à 12 h 00, présentation du menu, service d'un effervescent, d'un blanc en seau, d'un rouge en panier, d'un plat à la russe, d'une boisson chaude, puis rangement.",
       "Cuisine : menu de 3 services pour 4 personnes, à envoyer à 12 h 30. Contrôler les marchandises avec la fiche, découpes et cuissons justes, dressage, températures, hygiène, sécurité, tri des déchets, nettoyage.",
       "La préséance, l'hygiène et la politesse comptent dans la note des deux jours."
-    ]],
-    ["Apporter", [
+     ]
+    ],
+    [
+     "Apporter",
+     [
       "Cuisine : pantalon et veste de cuisine, charlotte ou calot, tablier bavette, 2 essuies, ses couteaux.",
       "Salle : jupe ou pantalon noir classique, chemisier blanc, petite veste, chaussures classiques cirées à petits talons, liteau, sommelier, stylo."
-    ]],
-    ["Interdit", [
+     ]
+    ],
+    [
+     "Interdit",
+     [
       "Bijoux et vernis."
-    ]],
-    ["Déroulement", [
+     ]
+    ],
+    [
+     "Déroulement",
+     [
       "Deux jours. Un groupe fait la salle puis la cuisine, l'autre l'inverse.",
       "Seulement si la théorie est réussie avec au moins 50 %.",
       "On peut devoir travailler en équipe ou à deux. La fin est annoncée quand le rangement est fait correctement."
-    ]]
-  ]
-}
-}
+     ]
+    ]
+   ]
+  },
+  "htc": {
+   "src": "Consignes officielles d'août 2026 à janvier 2027 (celles de février à juillet ne sont pas encore publiées)",
+   "g": [
+    [
+     "Pour avoir tous les points",
+     [
+      "Cuisine : expliquer chaque recette étape par étape, avec les bons termes techniques. Exemple du jury pour la glace vanille : chauffer le lait avec la vanille, faire un ruban, verser le lait sur le ruban, cuire à la nappe, refroidir en foulant et en ajoutant la crème, passer en sorbetière."
+     ]
+    ],
+    [
+     "Apporter",
+     [
+      "Crayons de couleur, crayon gris, gomme, latte.",
+      "Calculatrice non programmable."
+     ]
+    ],
+    [
+     "Interdit",
+     [
+      "Dictionnaire, correcteur orthographique, Tipp-Ex, brouillons, calculatrice programmable."
+     ]
+    ],
+    [
+     "Déroulement",
+     [
+      "Écrit sur la salle, la cuisine et la réception.",
+      "Il faut au moins 50 % pour avoir le droit de passer la pratique.",
+      "La rencontre obligatoire du 17 février doit avoir été faite."
+     ]
+    ]
+   ]
+  },
+  "hts": {
+   "src": "Consignes officielles d'août 2026 à janvier 2027 (celles de février à juillet ne sont pas encore publiées)",
+   "g": [
+    [
+     "Pour avoir tous les points",
+     [
+      "Salle : les services avec leurs avantages et inconvénients, la carte des régions viticoles françaises, le service du vin (présentation, étiquette, débouchage), les bons de commande, les annonces en cuisine, la préséance, la brigade et le rôle de chacun, l'accueil et la prise de commande, les allergènes, des cas pratiques.",
+      "Réception : le rôle de la réception, les types d'hébergement et les formules, le vocabulaire, les demandes et les plaintes, les documents et les réservations, les qualités d'un réceptionniste."
+     ]
+    ],
+    [
+     "Apporter",
+     [
+      "Crayons de couleur, crayon gris, gomme, latte.",
+      "Calculatrice non programmable."
+     ]
+    ],
+    [
+     "Interdit",
+     [
+      "Dictionnaire, correcteur orthographique, Tipp-Ex, brouillons, calculatrice programmable."
+     ]
+    ],
+    [
+     "Déroulement",
+     [
+      "Écrit sur la salle, la cuisine et la réception.",
+      "Il faut au moins 50 % pour avoir le droit de passer la pratique.",
+      "La rencontre obligatoire du 17 février doit avoir été faite."
+     ]
+    ]
+   ]
+  }
+ }
 }
