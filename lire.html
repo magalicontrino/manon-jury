@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lire le cours</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=DM+Mono:wght@400&display=swap">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;background:#f4f2ee;color:#1b1b1b;font-family:'Outfit',-apple-system,'Segoe UI',Arial,sans-serif}
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;padding:10px 12px;background:#fff;border-bottom:1px solid #e3dfd8}
+.bar a,.bar button{flex:none;font:600 14px 'Outfit',sans-serif;text-decoration:none;border-radius:8px;padding:8px 12px;border:0;cursor:pointer}
+.back{color:#1b1b1b;background:#f4f2ee}
+.dl{color:#fff;background:#e8308a}
+.dl:hover{background:#c2186f}
+.pr{color:#e8308a;background:#fff;border:1px solid #e8308a!important}
+.tt{flex:1;min-width:0}
+.tt b{display:block;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tt small{display:block;font:400 12px 'DM Mono',monospace;color:#8a877f}
+#pages{max-width:900px;margin:0 auto;padding:16px 10px 60px}
+.pg{background:#fff;margin:0 auto 14px;box-shadow:0 1px 3px rgba(0,0,0,.08);border-radius:4px;overflow:hidden}
+.pg canvas{display:block;width:100%;height:auto}
+.pg:empty{display:flex;align-items:center;justify-content:center}
+.pg:empty::before{content:"Page " attr(data-p) " · chargement…";font:400 13px "DM Mono",monospace;color:#aaa59c}
+.msg{text-align:center;color:#6b6963;padding:40px 16px;font-size:16px;line-height:1.5}
+.msg a{color:#e8308a;font-weight:600}
+@media (max-width:520px){.pr{display:none}.bar a,.bar button{padding:8px 10px}}
+@media print{.bar{display:none}#pages{padding:0;max-width:none}.pg{box-shadow:none;margin:0;border-radius:0;break-after:page}}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a class="back" href="index.html#res" aria-label="Retour aux ressources">← Retour</a>
+  <div class="tt"><b id="titre">Cours</b><small id="info">Chargement…</small></div>
+  <button class="pr" type="button" id="imprimer">Imprimer</button>
+  <a class="dl" id="telecharger" href="#" download>Télécharger</a>
+</div>
+<div id="pages"><p class="msg">Ouverture du cours…</p></div>
+<script type="module">
+const q = new URLSearchParams(location.search);
+const f = q.get('f') || '';
+const t = q.get('t') || 'Cours';
+const box = document.getElementById('pages');
+document.getElementById('titre').textContent = t;
+document.title = t;
+// Seulement les PDF du dossier ecole/ du site
+if (!/^ecole\/[a-z0-9-]+\/[a-z0-9-]+\.pdf$/.test(f)) {
+  box.innerHTML = '<p class="msg">Ce cours est introuvable. <a href="index.html#res">Retour aux ressources</a></p>';
+  document.getElementById('info').textContent = '';
+} else {
+  const dl = document.getElementById('telecharger');
+  dl.href = f;
+  document.getElementById('imprimer').onclick = () => window.open(f, '_blank');
+  try {
+    const pdfjs = await import('https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.min.mjs');
+    pdfjs.GlobalWorkerOptions.workerSrc = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.worker.min.mjs';
+    const doc = await pdfjs.getDocument(f).promise;
+    const n = doc.numPages;
+    document.getElementById('info').textContent = n + ' pages';
+    box.innerHTML = '';
+    // Une boîte par page, dessinée seulement quand elle approche de l'écran
+    const first = await doc.getPage(1);
+    const v1 = first.getViewport({ scale: 1 });
+    const ratio = v1.height / v1.width;
+    const slots = [];
+    for (let i = 1; i <= n; i++) {
+      const d = document.createElement('div');
+      d.className = 'pg'; d.dataset.p = i;
+      d.style.aspectRatio = (1 / ratio).toFixed(4);
+      d.setAttribute('aria-label', 'Page ' + i);
+      box.appendChild(d); slots.push(d);
+    }
+    const drawn = new Set();
+    async function draw(d) {
+      const i = +d.dataset.p;
+      if (drawn.has(i)) return; drawn.add(i);
+      const page = await doc.getPage(i);
+      const w = d.clientWidth || 800;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const vp = page.getViewport({ scale: (w * dpr) / page.getViewport({ scale: 1 }).width });
+      const c = document.createElement('canvas');
+      c.width = Math.floor(vp.width); c.height = Math.floor(vp.height);
+      await page.render({ canvasContext: c.getContext('2d'), viewport: vp }).promise;
+      d.style.aspectRatio = ''; d.appendChild(c);
+    }
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) draw(e.target); }), { rootMargin: '800px 0px' });
+    slots.forEach(s => io.observe(s));
+  } catch (e) {
+    box.innerHTML = '<p class="msg">Le cours ne s’affiche pas ici. <a href="' + f + '">Ouvrir le PDF</a></p>';
+    document.getElementById('info').textContent = '';
+  }
+}
+</script>
+</body>
+</html>
