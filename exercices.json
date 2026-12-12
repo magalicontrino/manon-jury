@@ -146,6 +146,126 @@
      "corr": "Avec un arbre : P(soupe) = 1/2, puis P(tarte) = 1/3. On multiplie le long de la branche : 1/2 × 1/3 = 1/6 ≈ 0,17. Il y a 2 × 3 = 6 menus possibles, un seul est soupe + tarte."
     }
    ]
+  },
+  {
+   "id": "ma-02",
+   "titre": "Série 2 · Les statistiques du cours",
+   "date": "2026-12-12",
+   "intro": "12 questions sur le cours de statistiques de Dream Your Life. Calculatrice autorisée. Arrondis au centième.",
+   "questions": [
+    {
+     "uaa": "Statistique (cours Dream Your Life)",
+     "q": "On interroge 700 élèves des écoles wallonnes sur le nombre de sports qu'ils pratiquent. Ces 700 élèves sont…",
+     "type": "choix",
+     "choix": [
+      "la population",
+      "un échantillon",
+      "la variable statistique"
+     ],
+     "rep": 1,
+     "corr": "La population, ce sont tous les élèves des écoles wallonnes. Les 700 élèves interrogés en sont une partie qui la représente : c'est un échantillon."
+    },
+    {
+     "uaa": "Statistique (cours Dream Your Life)",
+     "q": "« La couleur préférée des élèves » est une variable…",
+     "type": "choix",
+     "choix": [
+      "qualitative",
+      "quantitative discrète",
+      "quantitative continue"
+     ],
+     "rep": 0,
+     "corr": "Les valeurs sont des mots (rouge, bleu…), on ne peut pas les mesurer : la variable est qualitative."
+    },
+    {
+     "uaa": "Statistique (cours Dream Your Life)",
+     "q": "« Le nombre de personnes qui vivent sous le même toit » est une variable…",
+     "type": "choix",
+     "choix": [
+      "qualitative",
+      "quantitative discrète",
+      "quantitative continue"
+     ],
+     "rep": 1,
+     "corr": "Ce sont des nombres qu'on compte (1, 2, 3…), avec un nombre limité de valeurs : quantitative discrète."
+    },
+    {
+     "uaa": "Statistique (cours Dream Your Life)",
+     "q": "« La température à midi » est une variable…",
+     "type": "choix",
+     "choix": [
+      "qualitative",
+      "quantitative discrète",
+      "quantitative continue"
+     ],
+     "rep": 2,
+     "corr": "Une température se mesure et peut prendre une infinité de valeurs (18,1 °C ; 18,15 °C…) : quantitative continue."
+    },
+    {
+     "uaa": "Statistique (cours Dream Your Life)",
+     "q": "Calcule la moyenne de cette série : 12 – 15 – 9 – 14 – 10.",
+     "type": "nombre",
+     "rep": 12,
+     "unite": "",
+     "corr": "Moyenne = (12 + 15 + 9 + 14 + 10) ÷ 5 = 60 ÷ 5 = 12."
+    },
+    {
+     "uaa": "Statistique (cours Dream Your Life)",
+     "q": "Quelle est la médiane de cette série : 18 – 7 – 12 – 25 – 9 – 30 – 14 ?",
+     "type": "nombre",
+     "rep": 14,
+     "unite": "",
+     "corr": "On range : 7 – 9 – 12 – 14 – 18 – 25 – 30. Il y a 7 valeurs (impair) : la médiane est la 4e, soit 14. Il y a 3 valeurs avant et 3 après."
+    },
+    {
+     "uaa": "Statistique (cours Dream Your Life)",
+     "q": "Quelle est la médiane de cette série rangée : 4 – 8 – 10 – 12 – 15 – 20 ?",
+     "type": "nombre",
+     "rep": 11,
+     "unite": "",
+     "corr": "Il y a 6 valeurs (pair) : la médiane est la moyenne des deux valeurs du milieu. (10 + 12) ÷ 2 = 22 ÷ 2 = 11."
+    },
+    {
+     "uaa": "Statistique (cours Dream Your Life)",
+     "q": "Quel est le mode de cette série : 3 – 5 – 5 – 7 – 5 – 8 – 7 ?",
+     "type": "nombre",
+     "rep": 5,
+     "unite": "",
+     "corr": "Le mode est la valeur qui revient le plus souvent. 5 apparaît 3 fois, 7 deux fois, les autres une fois. Le mode est 5."
+    },
+    {
+     "uaa": "Statistique (cours Dream Your Life)",
+     "q": "Températures de la semaine : 22 – 17 – 19 – 25 – 19 – 26 °C. Quelle est l'étendue ?",
+     "type": "nombre",
+     "rep": 9,
+     "unite": "°C",
+     "corr": "Étendue = la plus grande valeur − la plus petite = 26 − 17 = 9 °C."
+    },
+    {
+     "uaa": "Statistique (cours Dream Your Life)",
+     "q": "Dans un café, on note les cafés pris par client : 1 café pour 8 clients, 2 cafés pour 10 clients, 3 cafés pour 2 clients. Quelle est la moyenne ?",
+     "type": "nombre",
+     "rep": 1.7,
+     "unite": "café(s)",
+     "corr": "N = 8 + 10 + 2 = 20. Somme des nᵢ · xᵢ = 1 × 8 + 2 × 10 + 3 × 2 = 8 + 20 + 6 = 34. Moyenne = 34 ÷ 20 = 1,70 café par client."
+    },
+    {
+     "uaa": "Statistique (cours Dream Your Life)",
+     "q": "Même café. Quelle est la fréquence (en %) des clients qui ont pris 2 cafés ?",
+     "type": "nombre",
+     "rep": 50,
+     "unite": "%",
+     "corr": "Fréquence = nᵢ ÷ N × 100 = 10 ÷ 20 × 100 = 50 %."
+    },
+    {
+     "uaa": "Statistique (cours Dream Your Life)",
+     "q": "Dans un diagramme circulaire, une valeur a une fréquence de 25 %. Quel est l'angle de son secteur ?",
+     "type": "nombre",
+     "rep": 90,
+     "unite": "°",
+     "corr": "Angle = fréquence en % × 3,6 = 25 × 3,6 = 90°. C'est un quart du cercle."
+    }
+   ]
   }
  ],
  "sc": [
@@ -286,6 +406,134 @@
      ],
      "rep": 2,
      "corr": "Une énergie renouvelable se reconstitue rapidement à l'échelle humaine : le vent (éolien), le soleil, l'eau, la biomasse. Le charbon, le gaz et le pétrole sont des énergies fossiles, non renouvelables."
+    }
+   ]
+  },
+  {
+   "id": "sc-02",
+   "titre": "Série 2 · Les 5 thèmes du cours",
+   "date": "2026-12-12",
+   "intro": "12 questions sur les 5 thèmes du cours de sciences de Dream Your Life. Calculatrice autorisée.",
+   "questions": [
+    {
+     "uaa": "Thème 1 · La Terre",
+     "q": "L'eau des océans, des rivières et des nuages forme…",
+     "type": "choix",
+     "choix": [
+      "la lithosphère",
+      "l'atmosphère",
+      "l'hydrosphère",
+      "la biosphère"
+     ],
+     "rep": 2,
+     "corr": "L'hydrosphère, c'est l'eau. La lithosphère est le sol, l'atmosphère l'air, la biosphère les êtres vivants."
+    },
+    {
+     "uaa": "Thème 1 · La Terre",
+     "q": "Une forêt est un puits de carbone parce que…",
+     "type": "choix",
+     "choix": [
+      "ses plantes fixent le CO₂ de l'air grâce à la photosynthèse",
+      "son sol est riche en humus",
+      "elle abrite beaucoup d'animaux"
+     ],
+     "rep": 0,
+     "corr": "Pendant la photosynthèse, les plantes prennent le CO₂ de l'air et le stockent dans leur bois : la forêt « avale » du carbone."
+    },
+    {
+     "uaa": "Thème 2 · Le son",
+     "q": "Un son a une période T = 0,004 s. Quelle est sa fréquence ?",
+     "type": "nombre",
+     "rep": 250,
+     "unite": "Hz",
+     "corr": "f = 1 ÷ T = 1 ÷ 0,004 = 250 Hz. N'oublie pas l'unité : le hertz (Hz)."
+    },
+    {
+     "uaa": "Thème 2 · Le son",
+     "q": "Un son a une fréquence de 12 000 Hz. Il est…",
+     "type": "choix",
+     "choix": [
+      "aigu",
+      "médium",
+      "grave"
+     ],
+     "rep": 0,
+     "corr": "Plus la fréquence est grande, plus le son est aigu. 12 000 Hz est une fréquence élevée : le son est aigu (et encore audible, car moins de 20 000 Hz)."
+    },
+    {
+     "uaa": "Thème 3 · Cellules et hérédité",
+     "q": "La méiose produit…",
+     "type": "choix",
+     "choix": [
+      "2 cellules identiques à la cellule de départ",
+      "4 cellules avec la moitié des chromosomes"
+     ],
+     "rep": 1,
+     "corr": "La méiose est une division double qui fabrique les gamètes : 4 cellules avec la moitié des chromosomes. La mitose, elle, donne 2 cellules identiques."
+    },
+    {
+     "uaa": "Thème 3 · Cellules et hérédité",
+     "q": "Combien de chromosomes a une personne avec une trisomie ?",
+     "type": "nombre",
+     "rep": 47,
+     "unite": "chromosomes",
+     "corr": "Normalement 46 chromosomes. Une trisomie, c'est trois chromosomes au lieu de deux sur une paire : 46 + 1 = 47."
+    },
+    {
+     "uaa": "Thème 3 · Cellules et hérédité",
+     "q": "Ce qu'on voit d'une personne (couleur des yeux, groupe sanguin…) s'appelle…",
+     "type": "choix",
+     "choix": [
+      "le génotype",
+      "le phénotype",
+      "le caryotype"
+     ],
+     "rep": 1,
+     "corr": "Le phénotype, c'est ce qu'on observe. Le génotype, ce sont les allèles qu'on porte. Le caryotype, c'est la photo des chromosomes."
+    },
+    {
+     "uaa": "Thème 4 · Solutions",
+     "q": "On dissout 6 g de sucre dans 300 mL d'eau. Quelle est la concentration massique ?",
+     "type": "nombre",
+     "rep": 20,
+     "unite": "g/L",
+     "corr": "On convertit d'abord : 300 mL = 0,3 L. C = m ÷ V = 6 g ÷ 0,3 L = 20 g/L."
+    },
+    {
+     "uaa": "Thème 4 · Solutions",
+     "q": "On prélève 25 mL d'une solution à 4 g/L et on complète avec de l'eau jusqu'à 200 mL. Quelle est la nouvelle concentration ?",
+     "type": "nombre",
+     "rep": 0.5,
+     "unite": "g/L",
+     "corr": "Dilution : Ci × Vi = Cf × Vf. Cf = 4 × 25 ÷ 200 = 100 ÷ 200 = 0,5 g/L."
+    },
+    {
+     "uaa": "Thème 4 · Solutions",
+     "q": "Le vinaigre a un pH de 3. Il est…",
+     "type": "choix",
+     "choix": [
+      "acide",
+      "neutre",
+      "basique"
+     ],
+     "rep": 0,
+     "corr": "pH plus petit que 7 = acide. pH 7 = neutre. pH plus grand que 7 = basique."
+    },
+    {
+     "uaa": "Thème 5 · Forces et énergie",
+     "q": "Une voiture roule à 72 km/h. Quelle est sa vitesse en m/s ?",
+     "type": "nombre",
+     "rep": 20,
+     "unite": "m/s",
+     "corr": "De km/h à m/s, on divise par 3,6 : 72 ÷ 3,6 = 20 m/s."
+    },
+    {
+     "uaa": "Thème 5 · Forces et énergie",
+     "q": "Une valise de 50 kg est posée sur une armoire de 2 m de haut. Quelle est son énergie potentielle ? (g = 9,81 N/kg)",
+     "type": "nombre",
+     "rep": 981,
+     "unite": "J",
+     "corr": "Ep = m × g × h = 50 × 9,81 × 2 = 981 J. Masse en kg, hauteur en m, résultat en joules."
     }
    ]
   }
