@@ -44,8 +44,8 @@ const t = q.get('t') || 'Cours';
 const box = document.getElementById('pages');
 document.getElementById('titre').textContent = t;
 document.title = t;
-// Seulement les PDF du dossier ecole/ du site
-if (!/^ecole\/[a-z0-9-]+\/[a-z0-9-]+\.pdf$/.test(f)) {
+// Seulement les PDF des dossiers ecole/ et corriges/ du site
+if (!/^(ecole|corriges)\/[a-z0-9-]+\/[a-z0-9-]+\.pdf$/.test(f)) {
   box.innerHTML = '<p class="msg">Ce cours est introuvable. <a href="index.html#res">Retour aux ressources</a></p>';
   document.getElementById('info').textContent = '';
 } else {
